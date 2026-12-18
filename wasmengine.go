@@ -8,12 +8,6 @@ import (
 	"github.com/keejkrej/quickpy/internal/wasmguest"
 )
 
-// New validates options, loads and compiles the artifact once, and returns a
-// Runtime. The artifact is compiled once and instantiated fresh per execution.
-func New(opts RuntimeOptions) (*Runtime, error) {
-	return newRuntime(context.Background(), opts, newWasmEngine)
-}
-
 type wasmEngine struct {
 	rt *wasmguest.Runtime
 }

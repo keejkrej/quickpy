@@ -1,44 +1,140 @@
 # QuickPy
 
-QuickPy is an experimental, embeddable Python execution runtime: a Go host
-drives a fresh WebAssembly instance of MicroPython per execution, with a narrow
-host-tool boundary, structured output, and explicit lifecycle and limits.
+QuickPy is an experimental Go library for running and resuming a
+[subset of Python](#python-subset-and-host-tools). The default engine uses
+[QuickPy's local fork of Grove](internal/python/README.md) to parse Python
+and `internal/bytecode` to compile it. A native Go VM (`internal/pyvm`) keeps
+explicit call frames and a heap so it can suspend execution and continue
+where it left off. No guest artifact is required.
 
-This repository contains an **M0-accepted feasibility baseline**, a
-**full M1-accepted public SDK + persistence milestone**, and an **accepted M2
-scripting foundation** (independent verification, 2026-11-19). M1 and M2
-acceptance are milestone verdicts, not production GA, a stable 1.0 API, CPython
-compatibility, or pi-go integration. See [`docs/M1_STATUS.md`](docs/M1_STATUS.md)
-for the accepted M1 evidence and constraints and
-[`docs/M2_STATUS.md`](docs/M2_STATUS.md) for the accepted M2 scripting
-foundation.
+Setting `RuntimeOptions.Artifact` explicitly selects the
+[MicroPython/WASM compatibility engine](#micropythonwasm-compatibility-engine).
+QuickPy never switches engines automatically. See
+[ADR-0002](docs/adr/0002-resumable-bytecode.md) for the trade-offs.
 
-## What this is
+## Run and resume a script
 
-- A fun/learning systems project exploring an embeddable Python runtime.
-- MicroPython's parser, bytecode VM, and GC, borrowed as the guest engine.
-- A temporary **C guest adapter** compiled to WASI with Zig.
-- A **Go/wazero host** that owns instantiation, tool dispatch, scheduling,
-  cancellation, and limits.
-- A written contract in [`docs/SPEC.md`](docs/SPEC.md) for the intended public
-  API and guest protocol.
+The [resume example](examples/resume/) uses a mocked print service. One
+process starts a job and pipes its continuation to a second process. Run
+from the repository root with Go 1.25 or newer and OpenSSL:
 
-## What this is not
+```sh
+export QUICKPY_CONTINUATION_KEY=$(openssl rand -hex 32)
+go run ./examples/resume start | go run ./examples/resume resume
+```
 
-- Not CPython or pip-compatible; it is a MicroPython subset.
-- Not a finished or stable public SDK; names and protocol shapes may change.
-- Not pi-go integration; that is a later milestone.
-- Not a Zig-language adapter yet. Zig is used as the C toolchain; a Zig core is
-  an optional later path.
-- Not OS process isolation. WASM is a guest memory/capability boundary, not a
-  process sandbox.
-- Not the proposed compiled-agent target in
-  [`docs/AGENT_TARGET.md`](docs/AGENT_TARGET.md); that is a post-M2 north star,
-  not current scope. The user-created `script-agent` test field is the next
-  consumer, and the eventual polyglot direction is broader than a single Python
-  agent.
+To try instruction slicing in your application, import `context` and
+`github.com/keejkrej/quickpy`:
 
-## Architecture at a glance
+```go
+func run(ctx context.Context) (quickpy.Result, error) {
+	r, err := quickpy.New(quickpy.RuntimeOptions{
+		MaxMemoryBytes: 16 << 20,
+		MaxExecutions:  1,
+	})
+	if err != nil {
+		return quickpy.Result{}, err
+	}
+	defer r.Close(context.Background())
+
+	e, err := r.Execute(ctx, quickpy.ExecuteRequest{
+		Filename:         "main.py",
+		Source:           "x = 6\nreturn x * 7",
+		InstructionSlice: 1,
+	})
+	if err != nil {
+		return quickpy.Result{}, err
+	}
+	result, err := e.Wait(ctx)
+	if err != nil || result.Status != quickpy.StatusSuspended {
+		return result, err
+	}
+	e, err = r.Resume(ctx, result.Continuation, 0)
+	if err != nil {
+		return quickpy.Result{}, err
+	}
+	return e.Wait(ctx) // StatusCompleted, Value: 42
+}
+```
+
+`Execute` and `Resume` each return an `*Execution`. Call `Wait(ctx)` on that
+handle. On `StatusCompleted`, `Result.Value` holds the top-level Python return
+value. On `StatusSuspended`, pass `Result.Continuation` (`[]byte`) to `Resume`
+when ready. A script can suspend more than once. Collect `Outputs` from each
+slice; `Instructions` and `ToolCalls` are cumulative. Resumed slices use the
+runtime's `EventSink`, even if `Execute` supplied a per-request sink.
+
+- `ExecuteRequest.InstructionSlice` and the last argument to `Resume` set the
+  number of instructions before a cooperative yield. Zero disables slicing.
+- `MaxInstructions` on `RuntimeOptions` or `ExecuteRequest` sets a hard ceiling
+  across all slices (default 1,000,000). Both limits count VM instructions.
+  CPU time per instruction can vary.
+- `MaxResumes` defaults to 10,000. Time spent suspended counts toward the
+  execution timeout.
+- `MaxMemoryBytes` caps logical VM memory up to a fixed 64 MiB ceiling.
+  The VM uses a monotonic arena without garbage collection, so allocations
+  persist across suspensions. Process RSS can exceed this limit.
+- The VM allows up to 256 call frames and 8,192 operand stack entries per frame.
+
+### Python subset and host tools
+
+The Go VM supports assignments, lists and dictionaries, `if`, `while`,
+`for` over `range`, functions, `async def`, `quickpy.run(main())`, top-level
+`await` and `return`, explicit state, and `print`. Integers are limited to
+`int64`; floating-point numbers use `float64`.
+
+The subset excludes nested functions, comprehensions, exception handling,
+arbitrary imports, decorators, annotations, and default arguments.
+
+QuickPy checks token complexity in a single lexer pass. The parser limits
+recursion, and the compiler separately limits syntax tree depth when generating
+bytecode. An unusually deep expression, even a long chain of additions, may
+now be rejected earlier when `Execute` compiles the source or `Resume`
+recompiles it. These checks do not cap compiler memory or CPU time. See
+[ADR-0003](docs/adr/0003-local-python-parser.md).
+
+Scripts can call only registered host tools, with one outstanding request at
+a time. `quickpy.tools.foo(...)` creates a one-shot awaitable. Only `await`
+or `quickpy.run` issues the host request:
+
+```python
+import quickpy
+return await quickpy.tools.foo(x=42)
+```
+
+For work that can outlive a slice, use `r.RegisterDurableTool("foo", tool)`
+with a `quickpy.DurableTool`. `Start(ctx, call)` returns a `quickpy.Value`
+handle. `Wait(ctx, call, handle)` can return `quickpy.ErrPending` to suspend.
+Resuming calls `Wait` again with the same handle. The optional
+`Cancel(ctx, call, handle)` callback cleans up if execution aborts.
+
+### Storing continuations
+
+Continuations are limited to 16 MiB including the envelope. `Resume` recompiles
+the stored source and verifies the bytecode hash, then restores the VM without
+replaying completed instructions.
+
+**Treat continuations as trusted, sensitive code and data.** The host must
+protect stored bytes against disclosure and tampering, prevent replay, and
+restore with the same build, capabilities, and policy. QuickPy authenticates
+continuations without encrypting them. The default key is process-local.
+To resume across processes or restarts, set `RuntimeOptions.ContinuationKey`
+to the same secret in both runtimes (at least 32 random bytes, scoped to one
+trust domain).
+
+`ToolCall.Key` stays stable for the same call when restoring a saved run.
+If a crash occurs before the first checkpoint, a fresh `Execute` creates a
+new run ID. The key alone cannot deduplicate effects across runs, so QuickPy
+cannot guarantee exactly-once effects. Use [explicit state](GLOSSARY.md)
+for data shared between separate executions. A continuation resumes the
+suspended execution itself.
+
+## MicroPython/WASM compatibility engine
+
+The build requirements, guest features, and M0–M2 acceptance evidence in
+this section apply only to the opt-in `Artifact` path.
+
+### Architecture at a glance
 
 ```
 Go application
@@ -53,7 +149,7 @@ The guest exposes a small transient ABI (`qp_abi_version`, `qp_alloc`,
 must enable wazero's experimental WebAssembly exception-handling feature because
 MicroPython's non-local-return implementation uses one EH tag.
 
-## Repository layout
+### Repository layout
 
 | Path | Purpose |
 |---|---|
@@ -75,7 +171,7 @@ MicroPython's non-local-return implementation uses one EH tag.
 | `cmd/quickpy-spike/` | Go/wazero CLI used for M0 evidence. |
 | `internal/wasmguest/` | Host adapter package and synthetic-fixture tests. |
 
-## Prerequisites
+### Prerequisites
 
 - **Go 1.25.0 or newer** (see `go.mod`).
 - **Zig 0.17.1** (provides the C toolchain and wasi-libc).
@@ -86,7 +182,7 @@ MicroPython's non-local-return implementation uses one EH tag.
 - Go dependency: `github.com/tetratelabs/wazero v1.12.0`, with
   `experimental.CoreFeaturesExceptionHandling` enabled by the host.
 
-## Build and verify from a clean clone
+### Build and verify from a clean clone
 
 ```sh
 git clone https://github.com/keejkrej/quickpy.git
@@ -123,7 +219,7 @@ go run ./cmd/quickpy-spike -artifact guest/build/quickpy.wasm -mode sleep0 -json
 it. The synthetic `.wasm` files under `internal/wasmguest/testdata/` are
 intentional committed fixtures, not the real guest.
 
-## Current status
+### Milestone history
 
 **M0 is accepted and historical.** Independent verification returned **GO on
 all 11 M0 exit criteria**. M0 is an accepted feasibility baseline, not a
@@ -163,9 +259,9 @@ confidentiality NO-GO was resolved. This is an accepted **scripting foundation**
 not full M2, a polyglot agent, a general OS sandbox, or a JavaScript facade
 inside QuickPy. See [`docs/M2_STATUS.md`](docs/M2_STATUS.md).
 
-The M0 evidence below is retained as history. Its artifact size, hash, and
-memory numbers are **stale** for the M1 artifact; use
-[`guest/M1_NOTES.md`](guest/M1_NOTES.md) for current guest metrics.
+The M0 evidence below is retained as history. Later guest measurements are in
+[`guest/M1_NOTES.md`](guest/M1_NOTES.md) and
+[`docs/M2_STATUS.md`](docs/M2_STATUS.md).
 
 Verified for M0 on the development machine:
 
@@ -191,15 +287,10 @@ Verified for M0 on the development machine:
   run. This is a process-level, approximate measurement; the spike CLI's own
   run reported ~13.1–13.6 MiB per instance.
 
-M0, M1, and the M2 scripting foundation are accepted. The next direction is the
-`script-agent` test field and polyglot composition against the runtime-neutral
-capability contract, with a new Zig adapter optional. The proposed
-compiled-agent target in [`docs/AGENT_TARGET.md`](docs/AGENT_TARGET.md) remains
-a future consumer, not current scope. Start with
-[`docs/M2_STATUS.md`](docs/M2_STATUS.md) and
-[`docs/HANDOFF.md`](docs/HANDOFF.md) §6.
+For the plans recorded at M2, see [`docs/M2_STATUS.md`](docs/M2_STATUS.md)
+and [`docs/HANDOFF.md`](docs/HANDOFF.md) §6.
 
-## Public SDK (M1, pre-1.0)
+### Public SDK (M1, pre-1.0)
 
 The public entry point is the root `quickpy` package. Names are concrete now but
 are **not stable before 1.0**; the semantics in `docs/SPEC.md` are the target.
@@ -229,7 +320,7 @@ func main() {
 
 	err = rt.RegisterTool("search", func(ctx context.Context, call quickpy.ToolCall) (quickpy.Value, error) {
 		// call.Args is a JSON-like quickpy.Value (nil, bool, int64, float64,
-		// string, []Value, map[string]Value).
+		// string, []any, map[string]any).
 		return map[string]any{"query": call.Args, "hits": []any{}}, nil
 	})
 	if err != nil {
@@ -280,7 +371,7 @@ real-artifact suite in [`integration/`](integration/); see
 coverage. `ConsoleEvent` and `ImageEvent` are real ABI 4 output channels; the
 guest emits ordered text, console, and image events.
 
-## Scripting foundation and opt-in filesystem (M2, accepted)
+### Scripting foundation and opt-in filesystem (M2, accepted)
 
 The M2 scripting foundation keeps the default posture unchanged: no ambient
 `os`, `open`, filesystem, network, environment, or process access. It adds two
@@ -317,10 +408,15 @@ if err != nil {
 }
 defer a.Close()
 
-rt, err := quickpy.New(quickpy.RuntimeOptions{ /* ... */ })
+rt, err := quickpy.New(quickpy.RuntimeOptions{
+	Artifact:       quickpy.ArtifactSource{Path: "guest/build/quickpy.wasm"},
+	MaxMemoryBytes: 64 << 20,
+	MaxExecutions:  4,
+})
 if err != nil {
 	log.Fatal(err)
 }
+defer rt.Close(context.Background())
 if err := quickpybridge.Install(rt, a); err != nil {
 	log.Fatal(err)
 }
@@ -345,7 +441,7 @@ build recipe, not an artifact distribution contract. A stripped darwin/arm64
 build measured 6,507,490 bytes with an earlier 251,590-byte artifact; that is a
 historical, run-specific observation, not a current size guarantee.
 
-## Known hard requirements and limitations
+### Known hard requirements and limitations
 
 M0, M1, and the M2 scripting foundation are accepted milestones, not
 production-readiness claims. The following are accepted MicroPython/runtime

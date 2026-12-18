@@ -2,7 +2,9 @@ package quickpy
 
 import (
 	"context"
+	"crypto/rand"
 	"fmt"
+	"maps"
 	"regexp"
 	"sort"
 	"sync"
@@ -12,14 +14,14 @@ import (
 
 var toolNameRE = regexp.MustCompile(`^[A-Za-z_][A-Za-z0-9_]{0,63}$`)
 
-// Runtime owns the compiled artifact, tool registry, and execution admission.
+// Runtime owns the engine, tool registry, and execution admission.
 // It is safe for concurrent use.
 type Runtime struct {
 	opts   RuntimeOptions
 	engine engine
 
 	toolMu sync.RWMutex
-	tools  map[string]ToolHandler
+	tools  map[string]registeredTool
 
 	mu     sync.Mutex
 	closed bool
@@ -38,6 +40,35 @@ type Runtime struct {
 	closeErr  error
 }
 
+// New selects the Go VM by default. When an artifact is supplied it is
+// compiled once and instantiated fresh per execution.
+func New(opts RuntimeOptions) (*Runtime, error) {
+	if opts.Artifact.Path != "" || opts.Artifact.Bytes != nil {
+		return newRuntime(context.Background(), opts, newWasmEngine)
+	}
+	resolved, err := validateLimits(opts)
+	if err != nil {
+		return nil, err
+	}
+	if resolved.MaxInstructions == 0 {
+		resolved.MaxInstructions = 1_000_000
+	}
+	if resolved.ContinuationKey == nil {
+		resolved.ContinuationKey = processKey()
+	} else if len(resolved.ContinuationKey) < 32 {
+		return nil, invalidRequest("new", "ContinuationKey must be at least 32 bytes")
+	} else {
+		resolved.ContinuationKey = append([]byte(nil), resolved.ContinuationKey...)
+	}
+	return initRuntime(resolved, vmEngine{}), nil
+}
+
+var processKey = sync.OnceValue(func() []byte {
+	key := make([]byte, 32)
+	rand.Read(key)
+	return key
+})
+
 func newRuntime(ctx context.Context, opts RuntimeOptions, factory engineFactory) (*Runtime, error) {
 	resolved, err := validateRuntimeOptions(opts)
 	if err != nil {
@@ -54,16 +85,23 @@ func newRuntime(ctx context.Context, opts RuntimeOptions, factory engineFactory)
 	if err != nil {
 		return nil, err
 	}
+	return initRuntime(resolved, eng), nil
+}
+
+func initRuntime(resolved RuntimeOptions, eng engine) *Runtime {
 	return &Runtime{
 		opts:      resolved,
 		engine:    eng,
-		tools:     make(map[string]ToolHandler),
+		tools:     make(map[string]registeredTool),
 		active:    make(map[*Execution]struct{}),
 		closeDone: make(chan struct{}),
-	}, nil
+	}
 }
 
 func validateRuntimeOptions(opts RuntimeOptions) (RuntimeOptions, error) {
+	if opts.MaxInstructions != 0 || opts.ContinuationKey != nil {
+		return opts, invalidRequest("new", "VM options are unsupported with a WASM artifact")
+	}
 	if opts.Artifact.Path == "" && len(opts.Artifact.Bytes) == 0 {
 		return opts, invalidRequest("new", "artifact is required")
 	}
@@ -76,6 +114,10 @@ func validateRuntimeOptions(opts RuntimeOptions) (RuntimeOptions, error) {
 		// change what was compiled.
 		opts.Artifact.Bytes = append([]byte(nil), opts.Artifact.Bytes...)
 	}
+	return validateLimits(opts)
+}
+
+func validateLimits(opts RuntimeOptions) (RuntimeOptions, error) {
 	if opts.MaxMemoryBytes <= 0 {
 		return opts, invalidRequest("new", "MaxMemoryBytes must be > 0")
 	}
@@ -143,18 +185,41 @@ func validateRuntimeOptions(opts RuntimeOptions) (RuntimeOptions, error) {
 // ^[A-Za-z_][A-Za-z0-9_]{0,63}$ and are unique per runtime. A duplicate
 // registration returns an error and leaves the previous handler in place.
 func (r *Runtime) RegisterTool(name string, h ToolHandler) error {
-	if !toolNameRE.MatchString(name) {
-		return invalidRequest("register_tool", fmt.Sprintf("invalid tool name %q", name))
-	}
 	if h == nil {
 		return invalidRequest("register_tool", "tool handler is nil")
+	}
+	return r.register(name, registeredTool{handler: h})
+}
+
+// RegisterDurableTool adds a resumable capability to a VM runtime. Durable
+// and ordinary tools share one namespace and the same registry snapshot.
+func (r *Runtime) RegisterDurableTool(name string, tool DurableTool) error {
+	if !r.isVM() || tool.Start == nil || tool.Wait == nil {
+		return invalidRequest("register_tool", "durable tools require the Go VM, Start and Wait")
+	}
+	return r.register(name, registeredTool{durable: &tool})
+}
+
+func (r *Runtime) isVM() bool {
+	_, ok := r.engine.(vmEngine)
+	return ok
+}
+
+type registeredTool struct {
+	handler ToolHandler
+	durable *DurableTool
+}
+
+func (r *Runtime) register(name string, tool registeredTool) error {
+	if !toolNameRE.MatchString(name) {
+		return invalidRequest("register_tool", fmt.Sprintf("invalid tool name %q", name))
 	}
 	r.toolMu.Lock()
 	defer r.toolMu.Unlock()
 	if _, ok := r.tools[name]; ok {
 		return invalidRequest("register_tool", fmt.Sprintf("tool %q is already registered", name))
 	}
-	r.tools[name] = h
+	r.tools[name] = tool
 	return nil
 }
 
@@ -185,9 +250,6 @@ func (r *Runtime) ToolNames() []string {
 // execution atomically, and returns a handle. Validation and capacity failures
 // return an immediate error and no handle.
 func (r *Runtime) Execute(ctx context.Context, req ExecuteRequest) (*Execution, error) {
-	if ctx == nil {
-		ctx = context.Background()
-	}
 	resolved, err := r.resolveRequest(req)
 	if err != nil {
 		return nil, err
@@ -198,26 +260,19 @@ func (r *Runtime) Execute(ctx context.Context, req ExecuteRequest) (*Execution, 
 		sink = req.EventSink
 	}
 
-	r.mu.Lock()
-	if r.closed {
-		r.mu.Unlock()
-		return nil, &Error{Kind: KindRuntimeClosed, Op: "execute", Message: "runtime is closed"}
+	if r.isVM() {
+		return r.executeVM(ctx, req, resolved, tools, sink)
 	}
-	r.activeMu.Lock()
-	if len(r.active) >= r.opts.MaxExecutions {
-		r.activeMu.Unlock()
-		r.mu.Unlock()
-		return nil, &Error{Kind: KindCapacityExceeded, Op: "execute", Message: fmt.Sprintf("max executions %d reached", r.opts.MaxExecutions)}
+	e, err := r.admit(ctx, "execute", sink)
+	if err != nil {
+		return nil, err
 	}
-	id := fmt.Sprintf("exec-%d", r.nextID.Add(1))
-	execCtx, cancel := context.WithCancelCause(ctx)
-	e := newExecution(r, id, execCtx, cancel, sink, resolved.MaxOutputBytes, r.opts.MaxStateBytes)
-	r.active[e] = struct{}{}
-	r.activeMu.Unlock()
-	r.wg.Add(1)
-	r.mu.Unlock()
-
-	go e.watchParent(ctx)
+	e.id = fmt.Sprintf("exec-%d", r.nextID.Add(1))
+	e.maxOutputBytes = resolved.MaxOutputBytes
+	handlers := make(map[string]ToolHandler, len(tools))
+	for name, tool := range tools {
+		handlers[name] = tool.handler
+	}
 	// The public contract treats MaxToolCalls == 0 as "no cap". The low-level
 	// engine uses -1 for unlimited and reserves 0 for its own M0 default, so
 	// map the public zero explicitly instead of forwarding math.MaxInt as a
@@ -229,7 +284,7 @@ func (r *Runtime) Execute(ctx context.Context, req ExecuteRequest) (*Execution, 
 	go r.runExecution(e, engineRequest{
 		Source:                 req.Source,
 		Filename:               req.Filename,
-		InitialState:           req.InitialState,
+		InitialState:           cloneValueTree(req.InitialState, true),
 		Timeout:                resolved.Timeout,
 		MaxMemoryBytes:         resolved.MaxMemoryBytes,
 		MaxMessageBytes:        r.opts.MaxMessageBytes,
@@ -240,20 +295,55 @@ func (r *Runtime) Execute(ctx context.Context, req ExecuteRequest) (*Execution, 
 		MaxConcurrentToolCalls: r.opts.MaxConcurrentToolCalls,
 		MaxPendingCalls:        r.opts.MaxPendingCalls,
 		MaxResumes:             r.opts.MaxResumes,
-		Tools:                  tools,
+		Tools:                  handlers,
 		Observer:               e.observe,
 	})
 	return e, nil
 }
 
+// admit reserves a slot and joins Close's wait group. Only cancellation is
+// visible to Close until the owner sets the run ID and limits and launches it.
+func (r *Runtime) admit(ctx context.Context, op string, sink func(Event)) (*Execution, error) {
+	if ctx == nil {
+		ctx = context.Background()
+	}
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	if r.closed {
+		return nil, &Error{Kind: KindRuntimeClosed, Op: op, Message: "runtime is closed"}
+	}
+	r.activeMu.Lock()
+	defer r.activeMu.Unlock()
+	if len(r.active) >= r.opts.MaxExecutions {
+		return nil, &Error{Kind: KindCapacityExceeded, Op: op, Message: fmt.Sprintf("max executions %d reached", r.opts.MaxExecutions)}
+	}
+	execCtx, cancel := context.WithCancelCause(ctx)
+	e := newExecution(r, execCtx, cancel, sink)
+	r.active[e] = struct{}{}
+	r.wg.Add(1)
+	go e.watchParent(ctx)
+	return e, nil
+}
+
 type resolvedRequest struct {
-	Timeout        time.Duration
-	MaxMemoryBytes int64
-	MaxOutputBytes int
-	MaxToolCalls   int
+	MaxInstructions uint64
+	Timeout         time.Duration
+	MaxMemoryBytes  int64
+	MaxOutputBytes  int
+	MaxToolCalls    int
 }
 
 func (r *Runtime) resolveRequest(req ExecuteRequest) (resolvedRequest, error) {
+	if !r.isVM() && (req.MaxInstructions != 0 || req.InstructionSlice != 0) {
+		return resolvedRequest{}, invalidRequest("execute", "instruction limits require the Go VM")
+	}
+	instructions := r.opts.MaxInstructions
+	if req.MaxInstructions > instructions {
+		return resolvedRequest{}, invalidRequest("execute", "MaxInstructions may only lower the runtime ceiling")
+	}
+	if req.MaxInstructions > 0 {
+		instructions = req.MaxInstructions
+	}
 	if req.Filename == "" {
 		return resolvedRequest{}, invalidRequest("execute", "filename is required")
 	}
@@ -303,32 +393,31 @@ func (r *Runtime) resolveRequest(req ExecuteRequest) (resolvedRequest, error) {
 		}
 		maxToolCalls = req.MaxToolCalls
 	}
-	if err := validateValue(req.InitialState, 0); err != nil {
+	if r.isVM() {
+		if err := r.validateVMInput(req); err != nil {
+			return resolvedRequest{}, err
+		}
+	} else if err := validateValue(req.InitialState, 0); err != nil {
 		return resolvedRequest{}, invalidRequest("execute", "InitialState: "+err.Error())
 	}
 	return resolvedRequest{
-		Timeout:        timeout,
-		MaxMemoryBytes: maxMemory,
-		MaxOutputBytes: maxOutput,
-		MaxToolCalls:   maxToolCalls,
+		MaxInstructions: instructions,
+		Timeout:         timeout,
+		MaxMemoryBytes:  maxMemory,
+		MaxOutputBytes:  maxOutput,
+		MaxToolCalls:    maxToolCalls,
 	}, nil
 }
 
-func (r *Runtime) snapshotTools() map[string]ToolHandler {
+func (r *Runtime) snapshotTools() map[string]registeredTool {
 	r.toolMu.RLock()
 	defer r.toolMu.RUnlock()
-	if len(r.tools) == 0 {
-		return nil
-	}
-	out := make(map[string]ToolHandler, len(r.tools))
-	for name, h := range r.tools {
-		out[name] = h
-	}
-	return out
+	return maps.Clone(r.tools)
 }
 
 func (r *Runtime) runExecution(e *Execution, req engineRequest) {
 	defer r.wg.Done()
+	defer e.cancel(nil)
 	var res engineResult
 	var err error
 	func() {

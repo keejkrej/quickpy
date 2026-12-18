@@ -1,5 +1,5 @@
-// Package quickpy provides an embeddable Python execution runtime backed by a
-// WASM guest. It is the public Go SDK described in docs/SPEC.md.
+// Package quickpy provides an embeddable Python subset with a Go bytecode VM
+// and an optional WASM guest.
 package quickpy
 
 import (
@@ -7,8 +7,8 @@ import (
 	"time"
 )
 
-// Value is a JSON-like value: nil, bool, int64, float64, string, []Value, or
-// map[string]Value. It is not a generic escape hatch for arbitrary Go values.
+// Value is a JSON-like value: nil, bool, int64, float64, string, []any, or
+// map[string]any. It is not a generic escape hatch for arbitrary Go values.
 type Value any
 
 // ArtifactSource identifies the compiled guest artifact. Set exactly one of
@@ -28,15 +28,17 @@ type ArtifactSource struct {
 // numeric limits select the documented defaults. MaxToolCalls == 0 explicitly
 // means no tool-call cap; set it to a positive value to enable the cap.
 //
-// MaxMemoryBytes is the only enforced memory cap. The current engine cannot
-// apply a tighter per-execution memory limit, so ExecuteRequest.MaxMemoryBytes
-// must be zero (inherit) or exactly equal to this value.
+// MaxMemoryBytes caps logical guest memory in the VM and linear memory for
+// WASM. The Go process may use more. ExecuteRequest.MaxMemoryBytes must be
+// zero (inherit) or exactly equal to this value.
 type RuntimeOptions struct {
+	// Omit Artifact for the Go VM. An explicit path or byte slice selects WASM.
 	Artifact ArtifactSource
 
 	MaxMemoryBytes int64
 	MaxExecutions  int
 
+	// VM timeouts include time spent suspended.
 	DefaultTimeout time.Duration
 
 	MaxSourceBytes         int
@@ -48,6 +50,14 @@ type RuntimeOptions struct {
 	MaxConcurrentToolCalls int
 	MaxPendingCalls        int
 	MaxResumes             int
+
+	// MaxInstructions limits VM instructions across all slices (default 1,000,000).
+	MaxInstructions uint64
+	// ContinuationKey authenticates VM continuations. By default all runtimes
+	// in this process share one random key. To resume across processes, supply
+	// the same secret of at least 32 random bytes, scoped to one trust domain.
+	// New copies it. Both VM options are unsupported with a WASM artifact.
+	ContinuationKey []byte
 
 	EventSink func(Event)
 }
@@ -65,9 +75,13 @@ type ExecuteRequest struct {
 	InitialState Value
 	Timeout      time.Duration
 
-	MaxMemoryBytes int64
-	MaxOutputBytes int
-	MaxToolCalls   int
+	MaxMemoryBytes  int64
+	MaxOutputBytes  int
+	MaxToolCalls    int
+	MaxInstructions uint64
+	// InstructionSlice suspends the VM after this many instructions. Zero runs
+	// until completion, a pending tool, or a hard limit.
+	InstructionSlice uint64
 
 	EventSink func(Event)
 }
@@ -75,8 +89,21 @@ type ExecuteRequest struct {
 // ToolHandler is a host capability callable from the guest.
 type ToolHandler func(ctx context.Context, call ToolCall) (Value, error)
 
+// DurableTool starts an operation and returns a JSON-like token. Wait receives
+// the same token on each attempt and may return ErrPending to suspend the VM.
+// Optional Cancel cleans up an outstanding operation if execution aborts.
+// It receives a separate cleanup context and may overlap a cancelled Wait.
+// Callbacks must honor their contexts. Use ToolCall.Key for idempotency.
+type DurableTool struct {
+	Start  func(context.Context, ToolCall) (Value, error)
+	Wait   func(context.Context, ToolCall, Value) (Value, error)
+	Cancel func(context.Context, ToolCall, Value) error
+}
+
 // ToolCall is one guest tool request.
 type ToolCall struct {
+	// Key identifies a logical VM call across suspensions. Empty for WASM.
+	Key         string
 	Name        string
 	Args        Value
 	ExecutionID string
@@ -106,9 +133,11 @@ const (
 	StatusTimedOut      Status = "timed_out"
 	StatusLimitExceeded Status = "limit_exceeded"
 	StatusStalled       Status = "stalled"
+	StatusSuspended     Status = "suspended"
 )
 
-// Result is the terminal outcome of one execution.
+// Result is the outcome of one execution handle. VM Outputs and Duration
+// cover this slice; Instructions and ToolCalls are cumulative for the run.
 type Result struct {
 	ExecutionID  string
 	Status       Status
@@ -116,6 +145,9 @@ type Result struct {
 	State        Value
 	StateWritten bool
 	ToolCalls    int
+	Instructions uint64
+	Value        Value  // Final VM value on success.
+	Continuation []byte // Opaque; present only for StatusSuspended. See Resume.
 	Duration     time.Duration
 	Guest        GuestInfo
 }
@@ -125,7 +157,7 @@ func (r Result) HasState() bool { return r.StateWritten }
 
 // GuestInfo identifies the guest engine for one execution.
 //
-// Engine and Version come from the ABI 0.4 guest identity metadata. If an
+// For WASM, Engine and Version come from ABI 0.4 guest identity metadata. If an
 // artifact omits the version, Version is "unknown" rather than blank.
 type GuestInfo struct {
 	Engine          string

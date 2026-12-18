@@ -1,0 +1,3782 @@
+[
+ {
+  "kind": "STRING",
+  "string": "\"\"\"Module docstring.\"\"\"",
+  "start": [
+   2,
+   0
+  ],
+  "end": [
+   2,
+   23
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   2,
+   23
+  ],
+  "end": [
+   2,
+   24
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "import",
+  "start": [
+   4,
+   0
+  ],
+  "end": [
+   4,
+   6
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "os",
+  "start": [
+   4,
+   7
+  ],
+  "end": [
+   4,
+   9
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   4,
+   9
+  ],
+  "end": [
+   4,
+   10
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "import",
+  "start": [
+   5,
+   0
+  ],
+  "end": [
+   5,
+   6
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "sys",
+  "start": [
+   5,
+   7
+  ],
+  "end": [
+   5,
+   10
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "as",
+  "start": [
+   5,
+   11
+  ],
+  "end": [
+   5,
+   13
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "system",
+  "start": [
+   5,
+   14
+  ],
+  "end": [
+   5,
+   20
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   5,
+   20
+  ],
+  "end": [
+   5,
+   21
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "from",
+  "start": [
+   6,
+   0
+  ],
+  "end": [
+   6,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "typing",
+  "start": [
+   6,
+   5
+  ],
+  "end": [
+   6,
+   11
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "import",
+  "start": [
+   6,
+   12
+  ],
+  "end": [
+   6,
+   18
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   6,
+   19
+  ],
+  "end": [
+   6,
+   20
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "Any",
+  "start": [
+   7,
+   4
+  ],
+  "end": [
+   7,
+   7
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   7,
+   7
+  ],
+  "end": [
+   7,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "Optional",
+  "start": [
+   8,
+   4
+  ],
+  "end": [
+   8,
+   12
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   8,
+   12
+  ],
+  "end": [
+   8,
+   13
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   9,
+   0
+  ],
+  "end": [
+   9,
+   1
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   9,
+   1
+  ],
+  "end": [
+   9,
+   2
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "CONSTANT",
+  "start": [
+   12,
+   0
+  ],
+  "end": [
+   12,
+   8
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   12,
+   9
+  ],
+  "end": [
+   12,
+   10
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "42",
+  "start": [
+   12,
+   11
+  ],
+  "end": [
+   12,
+   13
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   12,
+   13
+  ],
+  "end": [
+   12,
+   14
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "FLOATS",
+  "start": [
+   13,
+   0
+  ],
+  "end": [
+   13,
+   6
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   13,
+   7
+  ],
+  "end": [
+   13,
+   8
+  ]
+ },
+ {
+  "kind": "LSQB",
+  "string": "[",
+  "start": [
+   13,
+   9
+  ],
+  "end": [
+   13,
+   10
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "3.14",
+  "start": [
+   13,
+   10
+  ],
+  "end": [
+   13,
+   14
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   14
+  ],
+  "end": [
+   13,
+   15
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": ".5",
+  "start": [
+   13,
+   16
+  ],
+  "end": [
+   13,
+   18
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   18
+  ],
+  "end": [
+   13,
+   19
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "5.",
+  "start": [
+   13,
+   20
+  ],
+  "end": [
+   13,
+   22
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   22
+  ],
+  "end": [
+   13,
+   23
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "1e10",
+  "start": [
+   13,
+   24
+  ],
+  "end": [
+   13,
+   28
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   28
+  ],
+  "end": [
+   13,
+   29
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "1_000_000",
+  "start": [
+   13,
+   30
+  ],
+  "end": [
+   13,
+   39
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   39
+  ],
+  "end": [
+   13,
+   40
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "0x_ff",
+  "start": [
+   13,
+   41
+  ],
+  "end": [
+   13,
+   46
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   46
+  ],
+  "end": [
+   13,
+   47
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "0o777",
+  "start": [
+   13,
+   48
+  ],
+  "end": [
+   13,
+   53
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   53
+  ],
+  "end": [
+   13,
+   54
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "0b1010",
+  "start": [
+   13,
+   55
+  ],
+  "end": [
+   13,
+   61
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   13,
+   61
+  ],
+  "end": [
+   13,
+   62
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "1j",
+  "start": [
+   13,
+   63
+  ],
+  "end": [
+   13,
+   65
+  ]
+ },
+ {
+  "kind": "RSQB",
+  "string": "]",
+  "start": [
+   13,
+   65
+  ],
+  "end": [
+   13,
+   66
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   13,
+   66
+  ],
+  "end": [
+   13,
+   67
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "class",
+  "start": [
+   16,
+   0
+  ],
+  "end": [
+   16,
+   5
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "Greeter",
+  "start": [
+   16,
+   6
+  ],
+  "end": [
+   16,
+   13
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   16,
+   13
+  ],
+  "end": [
+   16,
+   14
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   16,
+   14
+  ],
+  "end": [
+   16,
+   15
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "    ",
+  "start": [
+   17,
+   0
+  ],
+  "end": [
+   17,
+   4
+  ]
+ },
+ {
+  "kind": "STRING",
+  "string": "\"\"\"A greeter.\"\"\"",
+  "start": [
+   17,
+   4
+  ],
+  "end": [
+   17,
+   20
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   17,
+   20
+  ],
+  "end": [
+   17,
+   21
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "def",
+  "start": [
+   19,
+   4
+  ],
+  "end": [
+   19,
+   7
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "__init__",
+  "start": [
+   19,
+   8
+  ],
+  "end": [
+   19,
+   16
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   19,
+   16
+  ],
+  "end": [
+   19,
+   17
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "self",
+  "start": [
+   19,
+   17
+  ],
+  "end": [
+   19,
+   21
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   19,
+   21
+  ],
+  "end": [
+   19,
+   22
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "name",
+  "start": [
+   19,
+   23
+  ],
+  "end": [
+   19,
+   27
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   19,
+   27
+  ],
+  "end": [
+   19,
+   28
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "str",
+  "start": [
+   19,
+   29
+  ],
+  "end": [
+   19,
+   32
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   19,
+   33
+  ],
+  "end": [
+   19,
+   34
+  ]
+ },
+ {
+  "kind": "STRING",
+  "string": "\"world\"",
+  "start": [
+   19,
+   35
+  ],
+  "end": [
+   19,
+   42
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   19,
+   42
+  ],
+  "end": [
+   19,
+   43
+  ]
+ },
+ {
+  "kind": "RARROW",
+  "string": "->",
+  "start": [
+   19,
+   44
+  ],
+  "end": [
+   19,
+   46
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "None",
+  "start": [
+   19,
+   47
+  ],
+  "end": [
+   19,
+   51
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   19,
+   51
+  ],
+  "end": [
+   19,
+   52
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   19,
+   52
+  ],
+  "end": [
+   19,
+   53
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "        ",
+  "start": [
+   20,
+   0
+  ],
+  "end": [
+   20,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "self",
+  "start": [
+   20,
+   8
+  ],
+  "end": [
+   20,
+   12
+  ]
+ },
+ {
+  "kind": "DOT",
+  "string": ".",
+  "start": [
+   20,
+   12
+  ],
+  "end": [
+   20,
+   13
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "name",
+  "start": [
+   20,
+   13
+  ],
+  "end": [
+   20,
+   17
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   20,
+   18
+  ],
+  "end": [
+   20,
+   19
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "name",
+  "start": [
+   20,
+   20
+  ],
+  "end": [
+   20,
+   24
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   20,
+   24
+  ],
+  "end": [
+   20,
+   25
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "self",
+  "start": [
+   21,
+   8
+  ],
+  "end": [
+   21,
+   12
+  ]
+ },
+ {
+  "kind": "DOT",
+  "string": ".",
+  "start": [
+   21,
+   12
+  ],
+  "end": [
+   21,
+   13
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "_count",
+  "start": [
+   21,
+   13
+  ],
+  "end": [
+   21,
+   19
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   21,
+   20
+  ],
+  "end": [
+   21,
+   21
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "0",
+  "start": [
+   21,
+   22
+  ],
+  "end": [
+   21,
+   23
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   21,
+   23
+  ],
+  "end": [
+   21,
+   24
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   23,
+   4
+  ],
+  "end": [
+   23,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "def",
+  "start": [
+   23,
+   4
+  ],
+  "end": [
+   23,
+   7
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "greet",
+  "start": [
+   23,
+   8
+  ],
+  "end": [
+   23,
+   13
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   23,
+   13
+  ],
+  "end": [
+   23,
+   14
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "self",
+  "start": [
+   23,
+   14
+  ],
+  "end": [
+   23,
+   18
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   23,
+   18
+  ],
+  "end": [
+   23,
+   19
+  ]
+ },
+ {
+  "kind": "STAR",
+  "string": "*",
+  "start": [
+   23,
+   20
+  ],
+  "end": [
+   23,
+   21
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   23,
+   21
+  ],
+  "end": [
+   23,
+   22
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "loud",
+  "start": [
+   23,
+   23
+  ],
+  "end": [
+   23,
+   27
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   23,
+   27
+  ],
+  "end": [
+   23,
+   28
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "bool",
+  "start": [
+   23,
+   29
+  ],
+  "end": [
+   23,
+   33
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   23,
+   34
+  ],
+  "end": [
+   23,
+   35
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "False",
+  "start": [
+   23,
+   36
+  ],
+  "end": [
+   23,
+   41
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   23,
+   41
+  ],
+  "end": [
+   23,
+   42
+  ]
+ },
+ {
+  "kind": "RARROW",
+  "string": "->",
+  "start": [
+   23,
+   43
+  ],
+  "end": [
+   23,
+   45
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "str",
+  "start": [
+   23,
+   46
+  ],
+  "end": [
+   23,
+   49
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   23,
+   49
+  ],
+  "end": [
+   23,
+   50
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   23,
+   50
+  ],
+  "end": [
+   23,
+   51
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "        ",
+  "start": [
+   24,
+   0
+  ],
+  "end": [
+   24,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "message",
+  "start": [
+   24,
+   8
+  ],
+  "end": [
+   24,
+   15
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   24,
+   16
+  ],
+  "end": [
+   24,
+   17
+  ]
+ },
+ {
+  "kind": "FSTRING_START",
+  "string": "f\"",
+  "start": [
+   24,
+   18
+  ],
+  "end": [
+   24,
+   20
+  ]
+ },
+ {
+  "kind": "FSTRING_MIDDLE",
+  "string": "Hello, ",
+  "start": [
+   24,
+   20
+  ],
+  "end": [
+   24,
+   27
+  ]
+ },
+ {
+  "kind": "LBRACE",
+  "string": "{",
+  "start": [
+   24,
+   27
+  ],
+  "end": [
+   24,
+   28
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "self",
+  "start": [
+   24,
+   28
+  ],
+  "end": [
+   24,
+   32
+  ]
+ },
+ {
+  "kind": "DOT",
+  "string": ".",
+  "start": [
+   24,
+   32
+  ],
+  "end": [
+   24,
+   33
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "name",
+  "start": [
+   24,
+   33
+  ],
+  "end": [
+   24,
+   37
+  ]
+ },
+ {
+  "kind": "RBRACE",
+  "string": "}",
+  "start": [
+   24,
+   37
+  ],
+  "end": [
+   24,
+   38
+  ]
+ },
+ {
+  "kind": "FSTRING_MIDDLE",
+  "string": "!",
+  "start": [
+   24,
+   38
+  ],
+  "end": [
+   24,
+   39
+  ]
+ },
+ {
+  "kind": "FSTRING_END",
+  "string": "\"",
+  "start": [
+   24,
+   39
+  ],
+  "end": [
+   24,
+   40
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   24,
+   40
+  ],
+  "end": [
+   24,
+   41
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "if",
+  "start": [
+   25,
+   8
+  ],
+  "end": [
+   25,
+   10
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "loud",
+  "start": [
+   25,
+   11
+  ],
+  "end": [
+   25,
+   15
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   25,
+   15
+  ],
+  "end": [
+   25,
+   16
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   25,
+   16
+  ],
+  "end": [
+   25,
+   17
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "            ",
+  "start": [
+   26,
+   0
+  ],
+  "end": [
+   26,
+   12
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "message",
+  "start": [
+   26,
+   12
+  ],
+  "end": [
+   26,
+   19
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   26,
+   20
+  ],
+  "end": [
+   26,
+   21
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "message",
+  "start": [
+   26,
+   22
+  ],
+  "end": [
+   26,
+   29
+  ]
+ },
+ {
+  "kind": "DOT",
+  "string": ".",
+  "start": [
+   26,
+   29
+  ],
+  "end": [
+   26,
+   30
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "upper",
+  "start": [
+   26,
+   30
+  ],
+  "end": [
+   26,
+   35
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   26,
+   35
+  ],
+  "end": [
+   26,
+   36
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   26,
+   36
+  ],
+  "end": [
+   26,
+   37
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   26,
+   37
+  ],
+  "end": [
+   26,
+   38
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   27,
+   8
+  ],
+  "end": [
+   27,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "return",
+  "start": [
+   27,
+   8
+  ],
+  "end": [
+   27,
+   14
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "message",
+  "start": [
+   27,
+   15
+  ],
+  "end": [
+   27,
+   22
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   27,
+   22
+  ],
+  "end": [
+   27,
+   23
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   30,
+   0
+  ],
+  "end": [
+   30,
+   0
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   30,
+   0
+  ],
+  "end": [
+   30,
+   0
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "def",
+  "start": [
+   30,
+   0
+  ],
+  "end": [
+   30,
+   3
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "main",
+  "start": [
+   30,
+   4
+  ],
+  "end": [
+   30,
+   8
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   30,
+   8
+  ],
+  "end": [
+   30,
+   9
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   30,
+   9
+  ],
+  "end": [
+   30,
+   10
+  ]
+ },
+ {
+  "kind": "RARROW",
+  "string": "->",
+  "start": [
+   30,
+   11
+  ],
+  "end": [
+   30,
+   13
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "int",
+  "start": [
+   30,
+   14
+  ],
+  "end": [
+   30,
+   17
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   30,
+   17
+  ],
+  "end": [
+   30,
+   18
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   30,
+   18
+  ],
+  "end": [
+   30,
+   19
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "    ",
+  "start": [
+   31,
+   0
+  ],
+  "end": [
+   31,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "greeter",
+  "start": [
+   31,
+   4
+  ],
+  "end": [
+   31,
+   11
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   31,
+   12
+  ],
+  "end": [
+   31,
+   13
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "Greeter",
+  "start": [
+   31,
+   14
+  ],
+  "end": [
+   31,
+   21
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   31,
+   21
+  ],
+  "end": [
+   31,
+   22
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   31,
+   22
+  ],
+  "end": [
+   31,
+   23
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   31,
+   23
+  ],
+  "end": [
+   31,
+   24
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "total",
+  "start": [
+   32,
+   4
+  ],
+  "end": [
+   32,
+   9
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   32,
+   10
+  ],
+  "end": [
+   32,
+   11
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "0",
+  "start": [
+   32,
+   12
+  ],
+  "end": [
+   32,
+   13
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   32,
+   13
+  ],
+  "end": [
+   32,
+   14
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "for",
+  "start": [
+   33,
+   4
+  ],
+  "end": [
+   33,
+   7
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "i",
+  "start": [
+   33,
+   8
+  ],
+  "end": [
+   33,
+   9
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "in",
+  "start": [
+   33,
+   10
+  ],
+  "end": [
+   33,
+   12
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "range",
+  "start": [
+   33,
+   13
+  ],
+  "end": [
+   33,
+   18
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   33,
+   18
+  ],
+  "end": [
+   33,
+   19
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "10",
+  "start": [
+   33,
+   19
+  ],
+  "end": [
+   33,
+   21
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   33,
+   21
+  ],
+  "end": [
+   33,
+   22
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   33,
+   22
+  ],
+  "end": [
+   33,
+   23
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   33,
+   23
+  ],
+  "end": [
+   33,
+   24
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "        ",
+  "start": [
+   34,
+   0
+  ],
+  "end": [
+   34,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "if",
+  "start": [
+   34,
+   8
+  ],
+  "end": [
+   34,
+   10
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "i",
+  "start": [
+   34,
+   11
+  ],
+  "end": [
+   34,
+   12
+  ]
+ },
+ {
+  "kind": "PERCENT",
+  "string": "%",
+  "start": [
+   34,
+   13
+  ],
+  "end": [
+   34,
+   14
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "2",
+  "start": [
+   34,
+   15
+  ],
+  "end": [
+   34,
+   16
+  ]
+ },
+ {
+  "kind": "EQEQUAL",
+  "string": "==",
+  "start": [
+   34,
+   17
+  ],
+  "end": [
+   34,
+   19
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "0",
+  "start": [
+   34,
+   20
+  ],
+  "end": [
+   34,
+   21
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   34,
+   21
+  ],
+  "end": [
+   34,
+   22
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   34,
+   22
+  ],
+  "end": [
+   34,
+   23
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "            ",
+  "start": [
+   35,
+   0
+  ],
+  "end": [
+   35,
+   12
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "total",
+  "start": [
+   35,
+   12
+  ],
+  "end": [
+   35,
+   17
+  ]
+ },
+ {
+  "kind": "PLUSEQUAL",
+  "string": "+=",
+  "start": [
+   35,
+   18
+  ],
+  "end": [
+   35,
+   20
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "i",
+  "start": [
+   35,
+   21
+  ],
+  "end": [
+   35,
+   22
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   35,
+   22
+  ],
+  "end": [
+   35,
+   23
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   36,
+   8
+  ],
+  "end": [
+   36,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "elif",
+  "start": [
+   36,
+   8
+  ],
+  "end": [
+   36,
+   12
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "i",
+  "start": [
+   36,
+   13
+  ],
+  "end": [
+   36,
+   14
+  ]
+ },
+ {
+  "kind": "EQEQUAL",
+  "string": "==",
+  "start": [
+   36,
+   15
+  ],
+  "end": [
+   36,
+   17
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "7",
+  "start": [
+   36,
+   18
+  ],
+  "end": [
+   36,
+   19
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   36,
+   19
+  ],
+  "end": [
+   36,
+   20
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   36,
+   20
+  ],
+  "end": [
+   36,
+   21
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "            ",
+  "start": [
+   37,
+   0
+  ],
+  "end": [
+   37,
+   12
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "continue",
+  "start": [
+   37,
+   12
+  ],
+  "end": [
+   37,
+   20
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   37,
+   20
+  ],
+  "end": [
+   37,
+   21
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   38,
+   8
+  ],
+  "end": [
+   38,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "else",
+  "start": [
+   38,
+   8
+  ],
+  "end": [
+   38,
+   12
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   38,
+   12
+  ],
+  "end": [
+   38,
+   13
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   38,
+   13
+  ],
+  "end": [
+   38,
+   14
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "            ",
+  "start": [
+   39,
+   0
+  ],
+  "end": [
+   39,
+   12
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "total",
+  "start": [
+   39,
+   12
+  ],
+  "end": [
+   39,
+   17
+  ]
+ },
+ {
+  "kind": "MINEQUAL",
+  "string": "-=",
+  "start": [
+   39,
+   18
+  ],
+  "end": [
+   39,
+   20
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "1",
+  "start": [
+   39,
+   21
+  ],
+  "end": [
+   39,
+   22
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   39,
+   22
+  ],
+  "end": [
+   39,
+   23
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   40,
+   4
+  ],
+  "end": [
+   40,
+   4
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   40,
+   4
+  ],
+  "end": [
+   40,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "while",
+  "start": [
+   40,
+   4
+  ],
+  "end": [
+   40,
+   9
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "total",
+  "start": [
+   40,
+   10
+  ],
+  "end": [
+   40,
+   15
+  ]
+ },
+ {
+  "kind": "GREATER",
+  "string": ">",
+  "start": [
+   40,
+   16
+  ],
+  "end": [
+   40,
+   17
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "100",
+  "start": [
+   40,
+   18
+  ],
+  "end": [
+   40,
+   21
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   40,
+   21
+  ],
+  "end": [
+   40,
+   22
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   40,
+   22
+  ],
+  "end": [
+   40,
+   23
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "        ",
+  "start": [
+   41,
+   0
+  ],
+  "end": [
+   41,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "total",
+  "start": [
+   41,
+   8
+  ],
+  "end": [
+   41,
+   13
+  ]
+ },
+ {
+  "kind": "DOUBLESLASHEQUAL",
+  "string": "//=",
+  "start": [
+   41,
+   14
+  ],
+  "end": [
+   41,
+   17
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "2",
+  "start": [
+   41,
+   18
+  ],
+  "end": [
+   41,
+   19
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   41,
+   19
+  ],
+  "end": [
+   41,
+   20
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   42,
+   4
+  ],
+  "end": [
+   42,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "try",
+  "start": [
+   42,
+   4
+  ],
+  "end": [
+   42,
+   7
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   42,
+   7
+  ],
+  "end": [
+   42,
+   8
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   42,
+   8
+  ],
+  "end": [
+   42,
+   9
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "        ",
+  "start": [
+   43,
+   0
+  ],
+  "end": [
+   43,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "result",
+  "start": [
+   43,
+   8
+  ],
+  "end": [
+   43,
+   14
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   43,
+   15
+  ],
+  "end": [
+   43,
+   16
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "10",
+  "start": [
+   43,
+   17
+  ],
+  "end": [
+   43,
+   19
+  ]
+ },
+ {
+  "kind": "SLASH",
+  "string": "/",
+  "start": [
+   43,
+   20
+  ],
+  "end": [
+   43,
+   21
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "total",
+  "start": [
+   43,
+   22
+  ],
+  "end": [
+   43,
+   27
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   43,
+   27
+  ],
+  "end": [
+   43,
+   28
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   44,
+   4
+  ],
+  "end": [
+   44,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "except",
+  "start": [
+   44,
+   4
+  ],
+  "end": [
+   44,
+   10
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "ZeroDivisionError",
+  "start": [
+   44,
+   11
+  ],
+  "end": [
+   44,
+   28
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "as",
+  "start": [
+   44,
+   29
+  ],
+  "end": [
+   44,
+   31
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "exc",
+  "start": [
+   44,
+   32
+  ],
+  "end": [
+   44,
+   35
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   44,
+   35
+  ],
+  "end": [
+   44,
+   36
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   44,
+   36
+  ],
+  "end": [
+   44,
+   37
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "        ",
+  "start": [
+   45,
+   0
+  ],
+  "end": [
+   45,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "print",
+  "start": [
+   45,
+   8
+  ],
+  "end": [
+   45,
+   13
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   45,
+   13
+  ],
+  "end": [
+   45,
+   14
+  ]
+ },
+ {
+  "kind": "FSTRING_START",
+  "string": "f\"",
+  "start": [
+   45,
+   14
+  ],
+  "end": [
+   45,
+   16
+  ]
+ },
+ {
+  "kind": "FSTRING_MIDDLE",
+  "string": "oops: ",
+  "start": [
+   45,
+   16
+  ],
+  "end": [
+   45,
+   22
+  ]
+ },
+ {
+  "kind": "LBRACE",
+  "string": "{",
+  "start": [
+   45,
+   22
+  ],
+  "end": [
+   45,
+   23
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "exc",
+  "start": [
+   45,
+   23
+  ],
+  "end": [
+   45,
+   26
+  ]
+ },
+ {
+  "kind": "RBRACE",
+  "string": "}",
+  "start": [
+   45,
+   26
+  ],
+  "end": [
+   45,
+   27
+  ]
+ },
+ {
+  "kind": "FSTRING_END",
+  "string": "\"",
+  "start": [
+   45,
+   27
+  ],
+  "end": [
+   45,
+   28
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   45,
+   28
+  ],
+  "end": [
+   45,
+   29
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   45,
+   29
+  ],
+  "end": [
+   45,
+   30
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "raise",
+  "start": [
+   46,
+   8
+  ],
+  "end": [
+   46,
+   13
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   46,
+   13
+  ],
+  "end": [
+   46,
+   14
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   47,
+   4
+  ],
+  "end": [
+   47,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "finally",
+  "start": [
+   47,
+   4
+  ],
+  "end": [
+   47,
+   11
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   47,
+   11
+  ],
+  "end": [
+   47,
+   12
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   47,
+   12
+  ],
+  "end": [
+   47,
+   13
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "        ",
+  "start": [
+   48,
+   0
+  ],
+  "end": [
+   48,
+   8
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "del",
+  "start": [
+   48,
+   8
+  ],
+  "end": [
+   48,
+   11
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "total",
+  "start": [
+   48,
+   12
+  ],
+  "end": [
+   48,
+   17
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   48,
+   17
+  ],
+  "end": [
+   48,
+   18
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   49,
+   4
+  ],
+  "end": [
+   49,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "values",
+  "start": [
+   49,
+   4
+  ],
+  "end": [
+   49,
+   10
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   49,
+   11
+  ],
+  "end": [
+   49,
+   12
+  ]
+ },
+ {
+  "kind": "LBRACE",
+  "string": "{",
+  "start": [
+   49,
+   13
+  ],
+  "end": [
+   49,
+   14
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "k",
+  "start": [
+   49,
+   14
+  ],
+  "end": [
+   49,
+   15
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   49,
+   15
+  ],
+  "end": [
+   49,
+   16
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "v",
+  "start": [
+   49,
+   17
+  ],
+  "end": [
+   49,
+   18
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "for",
+  "start": [
+   49,
+   19
+  ],
+  "end": [
+   49,
+   22
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "k",
+  "start": [
+   49,
+   23
+  ],
+  "end": [
+   49,
+   24
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   49,
+   24
+  ],
+  "end": [
+   49,
+   25
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "v",
+  "start": [
+   49,
+   26
+  ],
+  "end": [
+   49,
+   27
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "in",
+  "start": [
+   49,
+   28
+  ],
+  "end": [
+   49,
+   30
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "enumerate",
+  "start": [
+   49,
+   31
+  ],
+  "end": [
+   49,
+   40
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   49,
+   40
+  ],
+  "end": [
+   49,
+   41
+  ]
+ },
+ {
+  "kind": "STRING",
+  "string": "\"abc\"",
+  "start": [
+   49,
+   41
+  ],
+  "end": [
+   49,
+   46
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   49,
+   46
+  ],
+  "end": [
+   49,
+   47
+  ]
+ },
+ {
+  "kind": "RBRACE",
+  "string": "}",
+  "start": [
+   49,
+   47
+  ],
+  "end": [
+   49,
+   48
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   49,
+   48
+  ],
+  "end": [
+   49,
+   49
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "squares",
+  "start": [
+   50,
+   4
+  ],
+  "end": [
+   50,
+   11
+  ]
+ },
+ {
+  "kind": "EQUAL",
+  "string": "=",
+  "start": [
+   50,
+   12
+  ],
+  "end": [
+   50,
+   13
+  ]
+ },
+ {
+  "kind": "LSQB",
+  "string": "[",
+  "start": [
+   50,
+   14
+  ],
+  "end": [
+   50,
+   15
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "x",
+  "start": [
+   50,
+   15
+  ],
+  "end": [
+   50,
+   16
+  ]
+ },
+ {
+  "kind": "DOUBLESTAR",
+  "string": "**",
+  "start": [
+   50,
+   17
+  ],
+  "end": [
+   50,
+   19
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "2",
+  "start": [
+   50,
+   20
+  ],
+  "end": [
+   50,
+   21
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "for",
+  "start": [
+   50,
+   22
+  ],
+  "end": [
+   50,
+   25
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "x",
+  "start": [
+   50,
+   26
+  ],
+  "end": [
+   50,
+   27
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "in",
+  "start": [
+   50,
+   28
+  ],
+  "end": [
+   50,
+   30
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "range",
+  "start": [
+   50,
+   31
+  ],
+  "end": [
+   50,
+   36
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   50,
+   36
+  ],
+  "end": [
+   50,
+   37
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "5",
+  "start": [
+   50,
+   37
+  ],
+  "end": [
+   50,
+   38
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   50,
+   38
+  ],
+  "end": [
+   50,
+   39
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "if",
+  "start": [
+   50,
+   40
+  ],
+  "end": [
+   50,
+   42
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "x",
+  "start": [
+   50,
+   43
+  ],
+  "end": [
+   50,
+   44
+  ]
+ },
+ {
+  "kind": "NOTEQUAL",
+  "string": "!=",
+  "start": [
+   50,
+   45
+  ],
+  "end": [
+   50,
+   47
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "3",
+  "start": [
+   50,
+   48
+  ],
+  "end": [
+   50,
+   49
+  ]
+ },
+ {
+  "kind": "RSQB",
+  "string": "]",
+  "start": [
+   50,
+   49
+  ],
+  "end": [
+   50,
+   50
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   50,
+   50
+  ],
+  "end": [
+   50,
+   51
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "assert",
+  "start": [
+   51,
+   4
+  ],
+  "end": [
+   51,
+   10
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "squares",
+  "start": [
+   51,
+   11
+  ],
+  "end": [
+   51,
+   18
+  ]
+ },
+ {
+  "kind": "COMMA",
+  "string": ",",
+  "start": [
+   51,
+   18
+  ],
+  "end": [
+   51,
+   19
+  ]
+ },
+ {
+  "kind": "STRING",
+  "string": "\"non-empty\"",
+  "start": [
+   51,
+   20
+  ],
+  "end": [
+   51,
+   31
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   51,
+   31
+  ],
+  "end": [
+   51,
+   32
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "global",
+  "start": [
+   52,
+   4
+  ],
+  "end": [
+   52,
+   10
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "CONSTANT",
+  "start": [
+   52,
+   11
+  ],
+  "end": [
+   52,
+   19
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   52,
+   19
+  ],
+  "end": [
+   52,
+   20
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "return",
+  "start": [
+   53,
+   4
+  ],
+  "end": [
+   53,
+   10
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "0",
+  "start": [
+   53,
+   11
+  ],
+  "end": [
+   53,
+   12
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "if",
+  "start": [
+   53,
+   13
+  ],
+  "end": [
+   53,
+   15
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "values",
+  "start": [
+   53,
+   16
+  ],
+  "end": [
+   53,
+   22
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "else",
+  "start": [
+   53,
+   23
+  ],
+  "end": [
+   53,
+   27
+  ]
+ },
+ {
+  "kind": "NUMBER",
+  "string": "1",
+  "start": [
+   53,
+   28
+  ],
+  "end": [
+   53,
+   29
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   53,
+   29
+  ],
+  "end": [
+   53,
+   30
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   56,
+   0
+  ],
+  "end": [
+   56,
+   0
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "if",
+  "start": [
+   56,
+   0
+  ],
+  "end": [
+   56,
+   2
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "__name__",
+  "start": [
+   56,
+   3
+  ],
+  "end": [
+   56,
+   11
+  ]
+ },
+ {
+  "kind": "EQEQUAL",
+  "string": "==",
+  "start": [
+   56,
+   12
+  ],
+  "end": [
+   56,
+   14
+  ]
+ },
+ {
+  "kind": "STRING",
+  "string": "\"__main__\"",
+  "start": [
+   56,
+   15
+  ],
+  "end": [
+   56,
+   25
+  ]
+ },
+ {
+  "kind": "COLON",
+  "string": ":",
+  "start": [
+   56,
+   25
+  ],
+  "end": [
+   56,
+   26
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   56,
+   26
+  ],
+  "end": [
+   56,
+   27
+  ]
+ },
+ {
+  "kind": "INDENT",
+  "string": "    ",
+  "start": [
+   57,
+   0
+  ],
+  "end": [
+   57,
+   4
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "system",
+  "start": [
+   57,
+   4
+  ],
+  "end": [
+   57,
+   10
+  ]
+ },
+ {
+  "kind": "DOT",
+  "string": ".",
+  "start": [
+   57,
+   10
+  ],
+  "end": [
+   57,
+   11
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "exit",
+  "start": [
+   57,
+   11
+  ],
+  "end": [
+   57,
+   15
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   57,
+   15
+  ],
+  "end": [
+   57,
+   16
+  ]
+ },
+ {
+  "kind": "NAME",
+  "string": "main",
+  "start": [
+   57,
+   16
+  ],
+  "end": [
+   57,
+   20
+  ]
+ },
+ {
+  "kind": "LPAR",
+  "string": "(",
+  "start": [
+   57,
+   20
+  ],
+  "end": [
+   57,
+   21
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   57,
+   21
+  ],
+  "end": [
+   57,
+   22
+  ]
+ },
+ {
+  "kind": "RPAR",
+  "string": ")",
+  "start": [
+   57,
+   22
+  ],
+  "end": [
+   57,
+   23
+  ]
+ },
+ {
+  "kind": "NEWLINE",
+  "string": "\n",
+  "start": [
+   57,
+   23
+  ],
+  "end": [
+   57,
+   24
+  ]
+ },
+ {
+  "kind": "DEDENT",
+  "string": "",
+  "start": [
+   58,
+   0
+  ],
+  "end": [
+   58,
+   0
+  ]
+ },
+ {
+  "kind": "ENDMARKER",
+  "string": "",
+  "start": [
+   58,
+   0
+  ],
+  "end": [
+   58,
+   0
+  ]
+ }
+]

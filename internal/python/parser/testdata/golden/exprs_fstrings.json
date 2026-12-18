@@ -1,0 +1,3544 @@
+[
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "values": []
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "abc"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 3,
+    "value": {
+     "t": "str",
+     "v": "a"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "t": "str",
+     "v": "b"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 115,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 97,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "values": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 7,
+       "value": {
+        "t": "str",
+        "v": ">5"
+       },
+       "kind": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 7,
+        "id": "w",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 7,
+        "id": "w",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      },
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 8,
+       "end_lineno": 1,
+       "end_col_offset": 11,
+       "value": {
+        "t": "str",
+        "v": ".2f"
+       },
+       "kind": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 115,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "values": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 7,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "value": {
+        "t": "str",
+        "v": ">"
+       },
+       "kind": null
+      },
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 8,
+       "end_lineno": 1,
+       "end_col_offset": 11,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 9,
+        "end_lineno": 1,
+        "end_col_offset": 10,
+        "id": "y",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "values": []
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 15,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "values": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "value": {
+        "t": "str",
+        "v": "%Y-%m-%d"
+       },
+       "kind": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 7,
+        "id": "a",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      },
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 8,
+       "end_lineno": 1,
+       "end_col_offset": 11,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 9,
+        "end_lineno": 1,
+        "end_col_offset": 10,
+        "id": "b",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 15,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 7,
+        "id": "a",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      },
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 8,
+       "end_lineno": 1,
+       "end_col_offset": 9,
+       "value": {
+        "t": "str",
+        "v": "b"
+       },
+       "kind": null
+      },
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 9,
+       "end_lineno": 1,
+       "end_col_offset": 12,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 10,
+        "end_lineno": 1,
+        "end_col_offset": 11,
+        "id": "c",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      },
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 12,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "value": {
+        "t": "str",
+        "v": "d"
+       },
+       "kind": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 12,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 12,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 7,
+        "id": "y",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": {
+        "_type": "JoinedStr",
+        "lineno": 1,
+        "col_offset": 7,
+        "end_lineno": 1,
+        "end_col_offset": 11,
+        "values": [
+         {
+          "_type": "FormattedValue",
+          "lineno": 1,
+          "col_offset": 8,
+          "end_lineno": 1,
+          "end_col_offset": 11,
+          "value": {
+           "_type": "Name",
+           "lineno": 1,
+           "col_offset": 9,
+           "end_lineno": 1,
+           "end_col_offset": 10,
+           "id": "z",
+           "ctx": "Load"
+          },
+          "conversion": -1,
+          "format_spec": null
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 15,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 10,
+       "value": {
+        "_type": "Constant",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 9,
+        "value": {
+         "t": "str",
+         "v": "+"
+        },
+        "kind": null
+       },
+       "conversion": -1,
+       "format_spec": null
+      },
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 10,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 11,
+        "end_lineno": 1,
+        "end_col_offset": 12,
+        "id": "y",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "t": "str",
+     "v": "a{b"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "}a"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "t": "str",
+     "v": "a{b}c"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 10,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 4,
+    "value": {
+     "t": "str",
+     "v": "{"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 7,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "t": "str",
+     "v": "}"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "x="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "t": "str",
+     "v": "x = "
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "t": "str",
+     "v": " x = "
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "x="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "values": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 6,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "value": {
+        "t": "str",
+        "v": ">5"
+       },
+       "kind": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "x="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 115,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 12,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "x="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 11,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 7,
+     "end_lineno": 1,
+     "end_col_offset": 10,
+     "values": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 8,
+       "end_lineno": 1,
+       "end_col_offset": 10,
+       "value": {
+        "t": "str",
+        "v": ">5"
+       },
+       "kind": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "t": "str",
+     "v": "x + y="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "value": {
+     "_type": "BinOp",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "left": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "x",
+      "ctx": "Load"
+     },
+     "op": "Add",
+     "right": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 8,
+      "id": "y",
+      "ctx": "Load"
+     }
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "t": "str",
+     "v": "ax="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "x="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "t": "str",
+     "v": "b"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "x="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 7,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "t": "str",
+     "v": "y="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 7,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "t": "str",
+     "v": "(x)="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "_type": "Tuple",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "elts": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 3,
+       "end_lineno": 1,
+       "end_col_offset": 4,
+       "id": "x",
+       "ctx": "Load"
+      }
+     ],
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Tuple",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "elts": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 3,
+       "end_lineno": 1,
+       "end_col_offset": 4,
+       "id": "x",
+       "ctx": "Load"
+      },
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 6,
+       "end_lineno": 1,
+       "end_col_offset": 7,
+       "id": "y",
+       "ctx": "Load"
+      }
+     ],
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Tuple",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "elts": [
+      {
+       "_type": "Starred",
+       "lineno": 1,
+       "col_offset": 3,
+       "end_lineno": 1,
+       "end_col_offset": 5,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 4,
+        "end_lineno": 1,
+        "end_col_offset": 5,
+        "id": "a",
+        "ctx": "Load"
+       },
+       "ctx": "Load"
+      }
+     ],
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "_type": "Yield",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "value": null
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 12,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 11,
+    "value": {
+     "_type": "Yield",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 10,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 10,
+      "id": "x",
+      "ctx": "Load"
+     }
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "value": {
+     "_type": "Await",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 12,
+     "value": {
+      "_type": "Call",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 12,
+      "func": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 9,
+       "end_lineno": 1,
+       "end_col_offset": 10,
+       "id": "f",
+       "ctx": "Load"
+      },
+      "args": [],
+      "keywords": []
+     }
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 15,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "value": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 10,
+      "id": "f_inner",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 11,
+       "end_lineno": 1,
+       "end_col_offset": 12,
+       "value": {
+        "t": "int",
+        "v": "1"
+       },
+       "kind": null
+      }
+     ],
+     "keywords": []
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "d",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Constant",
+      "lineno": 1,
+      "col_offset": 5,
+      "end_lineno": 1,
+      "end_col_offset": 10,
+      "value": {
+       "t": "str",
+       "v": "key"
+      },
+      "kind": null
+     },
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "d",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Constant",
+      "lineno": 1,
+      "col_offset": 5,
+      "end_lineno": 1,
+      "end_col_offset": 10,
+      "value": {
+       "t": "str",
+       "v": "key"
+      },
+      "kind": null
+     },
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "value": {
+     "_type": "Attribute",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 17,
+     "value": {
+      "_type": "Attribute",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 11,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 3,
+       "end_lineno": 1,
+       "end_col_offset": 6,
+       "id": "obj",
+       "ctx": "Load"
+      },
+      "attr": "attr",
+      "ctx": "Load"
+     },
+     "attr": "chain",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "value": {
+     "_type": "BinOp",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 12,
+     "left": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "a",
+      "ctx": "Load"
+     },
+     "op": "Add",
+     "right": {
+      "_type": "BinOp",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 12,
+      "left": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 7,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "id": "b",
+       "ctx": "Load"
+      },
+      "op": "Mult",
+      "right": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 11,
+       "end_lineno": 1,
+       "end_col_offset": 12,
+       "id": "c",
+       "ctx": "Load"
+      }
+     }
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 18,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 17,
+    "value": {
+     "_type": "IfExp",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 16,
+     "test": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 9,
+      "id": "y",
+      "ctx": "Load"
+     },
+     "body": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "x",
+      "ctx": "Load"
+     },
+     "orelse": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 16,
+      "id": "z",
+      "ctx": "Load"
+     }
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 18,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 17,
+    "value": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 16,
+     "func": {
+      "_type": "Lambda",
+      "lineno": 1,
+      "col_offset": 4,
+      "end_lineno": 1,
+      "end_col_offset": 13,
+      "args": {
+       "_type": "arguments",
+       "posonlyargs": [],
+       "args": [],
+       "vararg": null,
+       "kwonlyargs": [],
+       "kw_defaults": [],
+       "kwarg": null,
+       "defaults": []
+      },
+      "body": {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 12,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "value": {
+        "t": "int",
+        "v": "0"
+       },
+       "kind": null
+      }
+     },
+     "args": [],
+     "keywords": []
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "value": {
+     "_type": "ListComp",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 17,
+     "elt": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 4,
+      "end_lineno": 1,
+      "end_col_offset": 5,
+      "id": "x",
+      "ctx": "Load"
+     },
+     "generators": [
+      {
+       "_type": "comprehension",
+       "target": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 10,
+        "end_lineno": 1,
+        "end_col_offset": 11,
+        "id": "x",
+        "ctx": "Store"
+       },
+       "iter": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 15,
+        "end_lineno": 1,
+        "end_col_offset": 16,
+        "id": "y",
+        "ctx": "Load"
+       },
+       "ifs": [],
+       "is_async": 0
+      }
+     ]
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 27,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 26,
+    "value": {
+     "_type": "DictComp",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 24,
+     "key": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 5,
+      "end_lineno": 1,
+      "end_col_offset": 6,
+      "id": "k",
+      "ctx": "Load"
+     },
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 9,
+      "id": "v",
+      "ctx": "Load"
+     },
+     "generators": [
+      {
+       "_type": "comprehension",
+       "target": {
+        "_type": "Tuple",
+        "lineno": 1,
+        "col_offset": 14,
+        "end_lineno": 1,
+        "end_col_offset": 18,
+        "elts": [
+         {
+          "_type": "Name",
+          "lineno": 1,
+          "col_offset": 14,
+          "end_lineno": 1,
+          "end_col_offset": 15,
+          "id": "k",
+          "ctx": "Store"
+         },
+         {
+          "_type": "Name",
+          "lineno": 1,
+          "col_offset": 17,
+          "end_lineno": 1,
+          "end_col_offset": 18,
+          "id": "v",
+          "ctx": "Store"
+         }
+        ],
+        "ctx": "Store"
+       },
+       "iter": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 22,
+        "end_lineno": 1,
+        "end_col_offset": 23,
+        "id": "d",
+        "ctx": "Load"
+       },
+       "ifs": [],
+       "is_async": 0
+      }
+     ]
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 15,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "value": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 12,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 11,
+        "id": "inner",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "value": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 17,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 16,
+       "value": {
+        "_type": "JoinedStr",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 15,
+        "values": [
+         {
+          "_type": "FormattedValue",
+          "lineno": 1,
+          "col_offset": 8,
+          "end_lineno": 1,
+          "end_col_offset": 14,
+          "value": {
+           "_type": "Name",
+           "lineno": 1,
+           "col_offset": 9,
+           "end_lineno": 1,
+           "end_col_offset": 13,
+           "id": "deep",
+           "ctx": "Load"
+          },
+          "conversion": -1,
+          "format_spec": null
+         }
+        ]
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "t": "str",
+     "v": "ab"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "t": "str",
+     "v": "ab"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 3,
+    "value": {
+     "t": "str",
+     "v": "a"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 7,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 11,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "value": {
+     "t": "str",
+     "v": "c"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 3,
+    "value": {
+     "t": "str",
+     "v": "a"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 7,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 8,
+     "end_lineno": 1,
+     "end_col_offset": 9,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "t": "str",
+     "v": "a"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 3,
+    "value": {
+     "t": "str",
+     "v": "a"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "values": []
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 11,
+    "value": {
+     "t": "str",
+     "v": "ac"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 4,
+    "value": {
+     "t": "str",
+     "v": "a"
+    },
+    "kind": "u"
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 7,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 8,
+     "end_lineno": 1,
+     "end_col_offset": 9,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 7,
+    "end_lineno": 1,
+    "end_col_offset": 11,
+    "value": {
+     "t": "str",
+     "v": "b"
+    },
+    "kind": "u"
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "\\n"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "\\d"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "str",
+     "v": "\\s"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 4,
+    "value": {
+     "t": "str",
+     "v": "\n"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 7,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "t": "str",
+     "v": "\t"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 16,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "value": {
+     "t": "str",
+     "v": "•"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 12,
+    "end_lineno": 1,
+    "end_col_offset": 15,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 13,
+     "end_lineno": 1,
+     "end_col_offset": 14,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "value": {
+     "t": "str",
+     "v": "A"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 7,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 3,
+  "end_col_offset": 6,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 2,
+    "end_col_offset": 0,
+    "value": {
+     "t": "str",
+     "v": "m\n"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 2,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 3,
+    "value": {
+     "_type": "Name",
+     "lineno": 2,
+     "col_offset": 1,
+     "end_lineno": 2,
+     "end_col_offset": 2,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 2,
+    "col_offset": 3,
+    "end_lineno": 3,
+    "end_col_offset": 3,
+    "value": {
+     "t": "str",
+     "v": "\nend"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 3,
+  "end_col_offset": 4,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 3,
+    "end_col_offset": 1,
+    "value": {
+     "_type": "Name",
+     "lineno": 2,
+     "col_offset": 0,
+     "end_lineno": 2,
+     "end_col_offset": 1,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 2,
+  "end_col_offset": 5,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 2,
+    "end_col_offset": 1,
+    "value": {
+     "t": "str",
+     "v": "ab"
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 2,
+    "col_offset": 1,
+    "end_lineno": 2,
+    "end_col_offset": 4,
+    "value": {
+     "_type": "Name",
+     "lineno": 2,
+     "col_offset": 2,
+     "end_lineno": 2,
+     "end_col_offset": 3,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 2,
+  "end_col_offset": 6,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 2,
+    "end_col_offset": 2,
+    "value": {
+     "t": "str",
+     "v": "(x \n)="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 2,
+    "end_col_offset": 3,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": 114,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 3,
+  "end_col_offset": 11,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 3,
+    "end_col_offset": 2,
+    "value": {
+     "t": "str",
+     "v": "(a  \n + b  \n)="
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 3,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "BinOp",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 2,
+     "end_col_offset": 4,
+     "left": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 7,
+      "id": "a",
+      "ctx": "Load"
+     },
+     "op": "Add",
+     "right": {
+      "_type": "Name",
+      "lineno": 2,
+      "col_offset": 3,
+      "end_lineno": 2,
+      "end_col_offset": 4,
+      "id": "b",
+      "ctx": "Load"
+     }
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 3,
+     "col_offset": 2,
+     "end_lineno": 3,
+     "end_col_offset": 7,
+     "values": [
+      {
+       "_type": "Constant",
+       "lineno": 3,
+       "col_offset": 3,
+       "end_lineno": 3,
+       "end_col_offset": 4,
+       "value": {
+        "t": "str",
+        "v": ">"
+       },
+       "kind": null
+      },
+      {
+       "_type": "FormattedValue",
+       "lineno": 3,
+       "col_offset": 4,
+       "end_lineno": 3,
+       "end_col_offset": 7,
+       "value": {
+        "_type": "Name",
+        "lineno": 3,
+        "col_offset": 5,
+        "end_lineno": 3,
+        "end_col_offset": 6,
+        "id": "w",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "values": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 7,
+       "value": {
+        "t": "str",
+        "v": "\n"
+       },
+       "kind": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 27,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "t": "str",
+     "v": "nested "
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 20,
+    "value": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 10,
+     "end_lineno": 1,
+     "end_col_offset": 19,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 12,
+       "end_lineno": 1,
+       "end_col_offset": 15,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 13,
+        "end_lineno": 1,
+        "end_col_offset": 14,
+        "id": "a",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      },
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 15,
+       "end_lineno": 1,
+       "end_col_offset": 18,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 16,
+        "end_lineno": 1,
+        "end_col_offset": 17,
+        "id": "b",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 20,
+    "end_lineno": 1,
+    "end_col_offset": 26,
+    "value": {
+     "t": "str",
+     "v": " outer"
+    },
+    "kind": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "value": {
+     "_type": "Constant",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 12,
+     "value": {
+      "t": "str",
+      "v": "literal"
+     },
+     "kind": null
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 18,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 17,
+    "value": {
+     "_type": "Constant",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 16,
+     "value": {
+      "t": "str",
+      "v": "quote reuse"
+     },
+     "kind": null
+    },
+    "conversion": -1,
+    "format_spec": null
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "values": [
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": {
+     "_type": "JoinedStr",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 17,
+     "values": [
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 10,
+       "value": {
+        "_type": "Constant",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 9,
+        "value": {
+         "t": "str",
+         "v": ">"
+        },
+        "kind": null
+       },
+       "conversion": -1,
+       "format_spec": null
+      },
+      {
+       "_type": "FormattedValue",
+       "lineno": 1,
+       "col_offset": 10,
+       "end_lineno": 1,
+       "end_col_offset": 17,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 11,
+        "end_lineno": 1,
+        "end_col_offset": 16,
+        "id": "width",
+        "ctx": "Load"
+       },
+       "conversion": -1,
+       "format_spec": null
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "_type": "JoinedStr",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 22,
+  "values": [
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "value": {
+     "t": "str",
+     "v": "unicode é "
+    },
+    "kind": null
+   },
+   {
+    "_type": "FormattedValue",
+    "lineno": 1,
+    "col_offset": 13,
+    "end_lineno": 1,
+    "end_col_offset": 16,
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 14,
+     "end_lineno": 1,
+     "end_col_offset": 15,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "conversion": -1,
+    "format_spec": null
+   },
+   {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 16,
+    "end_lineno": 1,
+    "end_col_offset": 21,
+    "value": {
+     "t": "str",
+     "v": " 😀"
+    },
+    "kind": null
+   }
+  ]
+ }
+]

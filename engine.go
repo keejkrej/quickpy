@@ -6,7 +6,7 @@ import (
 )
 
 // engine is the narrow boundary between the public SDK and the low-level
-// wasmguest runtime. Tests inject a fake implementation.
+// runtime engines. Tests inject a fake implementation.
 type engine interface {
 	Execute(ctx context.Context, req engineRequest) (engineResult, error)
 	Close(ctx context.Context) error
@@ -24,6 +24,7 @@ type engineOptions struct {
 }
 
 type engineRequest struct {
+	VM           *vmRun
 	Source       string
 	Filename     string
 	InitialState Value
@@ -45,6 +46,9 @@ type engineRequest struct {
 }
 
 type engineResult struct {
+	Instructions uint64
+	Value        Value
+	Continuation []byte
 	Status       Status
 	State        Value
 	StateWritten bool
