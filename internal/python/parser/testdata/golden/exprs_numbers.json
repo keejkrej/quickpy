@@ -1,0 +1,546 @@
+[
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 1,
+  "value": {
+   "t": "int",
+   "v": "0"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 1,
+  "value": {
+   "t": "int",
+   "v": "7"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "value": {
+   "t": "int",
+   "v": "0"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "value": {
+   "t": "int",
+   "v": "123456789"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 30,
+  "value": {
+   "t": "int",
+   "v": "123456789012345678901234567890"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "value": {
+   "t": "int",
+   "v": "9223372036854775807"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "value": {
+   "t": "int",
+   "v": "9223372036854775808"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "value": {
+   "t": "int",
+   "v": "123456"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "value": {
+   "t": "int",
+   "v": "0"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "value": {
+   "t": "int",
+   "v": "3735928559"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "value": {
+   "t": "int",
+   "v": "3735928559"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "int",
+   "v": "255"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 20,
+  "value": {
+   "t": "int",
+   "v": "4722366482869645213695"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "int",
+   "v": "511"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "int",
+   "v": "15"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "int",
+   "v": "10"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "int",
+   "v": "5"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "value": {
+   "t": "float",
+   "v": "000000000000f83f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "value": {
+   "t": "float",
+   "v": "000000000000e03f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "value": {
+   "t": "float",
+   "v": "0000000000001440"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "float",
+   "v": "000000000088b340"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "float",
+   "v": "000000205fa00242"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "float",
+   "v": "000000205fa00242"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "float",
+   "v": "000000205fa00242"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "float",
+   "v": "bbbdd7d9df7cdb3d"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "value": {
+   "t": "float",
+   "v": "0000000000448f40"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "value": {
+   "t": "float",
+   "v": "000000e179dd3742"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "float",
+   "v": "000000000000f07f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "float",
+   "v": "0000000000000000"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "value": {
+   "t": "float",
+   "v": "6e861bf0f9210940"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "value": {
+   "t": "float",
+   "v": "9a9999999999b93f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "value": {
+   "t": "complex",
+   "re": "0000000000000000",
+   "im": "000000000000f03f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "value": {
+   "t": "complex",
+   "re": "0000000000000000",
+   "im": "000000000000f03f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "complex",
+   "re": "0000000000000000",
+   "im": "000000000000f83f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "value": {
+   "t": "complex",
+   "re": "0000000000000000",
+   "im": "0000000000000000"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "complex",
+   "re": "0000000000000000",
+   "im": "0000000000002440"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "value": {
+   "t": "complex",
+   "re": "0000000000000000",
+   "im": "000000000000e03f"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "complex",
+   "re": "0000000000000000",
+   "im": "0000000000408f40"
+  },
+  "kind": null
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "left": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "value": {
+    "t": "int",
+    "v": "2"
+   },
+   "kind": null
+  },
+  "op": "Add",
+  "right": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 4,
+   "end_lineno": 1,
+   "end_col_offset": 6,
+   "value": {
+    "t": "complex",
+    "re": "0000000000000000",
+    "im": "0000000000000840"
+   },
+   "kind": null
+  }
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "float",
+   "v": "0080e03779c34143"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 20,
+  "value": {
+   "t": "float",
+   "v": "350f63bab4697b43"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "value": {
+   "t": "float",
+   "v": "8dedb5a0f7c6b03e"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "float",
+   "v": "7dc39425ad49b254"
+  },
+  "kind": null
+ }
+]

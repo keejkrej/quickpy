@@ -1,0 +1,2084 @@
+[
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 12,
+     "id": "int",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [],
+    "value": {
+     "_type": "BinOp",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 18,
+     "left": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 12,
+      "id": "int",
+      "ctx": "Load"
+     },
+     "op": "BitOr",
+     "right": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "id": "str",
+      "ctx": "Load"
+     }
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 33,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 10,
+     "id": "Alias",
+     "ctx": "Store"
+    },
+    "type_params": [],
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 13,
+     "end_lineno": 1,
+     "end_col_offset": 33,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 13,
+      "end_lineno": 1,
+      "end_col_offset": 17,
+      "id": "list",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Subscript",
+      "lineno": 1,
+      "col_offset": 18,
+      "end_lineno": 1,
+      "end_col_offset": 32,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 18,
+       "end_lineno": 1,
+       "end_col_offset": 22,
+       "id": "dict",
+       "ctx": "Load"
+      },
+      "slice": {
+       "_type": "Tuple",
+       "lineno": 1,
+       "col_offset": 23,
+       "end_lineno": 1,
+       "end_col_offset": 31,
+       "elts": [
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 23,
+         "end_lineno": 1,
+         "end_col_offset": 26,
+         "id": "str",
+         "ctx": "Load"
+        },
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 28,
+         "end_lineno": 1,
+         "end_col_offset": 31,
+         "id": "int",
+         "ctx": "Load"
+        }
+       ],
+       "ctx": "Load"
+      },
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 19,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 8,
+      "name": "T",
+      "bound": null,
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 12,
+     "end_lineno": 1,
+     "end_col_offset": 19,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 12,
+      "end_lineno": 1,
+      "end_col_offset": 16,
+      "id": "list",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 17,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "id": "T",
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 25,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 8,
+      "name": "T",
+      "bound": null,
+      "default_value": null
+     },
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 10,
+      "end_lineno": 1,
+      "end_col_offset": 11,
+      "name": "U",
+      "bound": null,
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 15,
+     "end_lineno": 1,
+     "end_col_offset": 25,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 19,
+      "id": "dict",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Tuple",
+      "lineno": 1,
+      "col_offset": 20,
+      "end_lineno": 1,
+      "end_col_offset": 24,
+      "elts": [
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 20,
+        "end_lineno": 1,
+        "end_col_offset": 21,
+        "id": "T",
+        "ctx": "Load"
+       },
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 23,
+        "end_lineno": 1,
+        "end_col_offset": 24,
+        "id": "U",
+        "ctx": "Load"
+       }
+      ],
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 8,
+      "name": "T",
+      "bound": null,
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 13,
+     "end_lineno": 1,
+     "end_col_offset": 14,
+     "id": "T",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 13,
+      "name": "T",
+      "bound": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 10,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "id": "int",
+       "ctx": "Load"
+      },
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 17,
+     "end_lineno": 1,
+     "end_col_offset": 18,
+     "id": "T",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 25,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 20,
+      "name": "T",
+      "bound": {
+       "_type": "Tuple",
+       "lineno": 1,
+       "col_offset": 10,
+       "end_lineno": 1,
+       "end_col_offset": 20,
+       "elts": [
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 11,
+         "end_lineno": 1,
+         "end_col_offset": 14,
+         "id": "int",
+         "ctx": "Load"
+        },
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 16,
+         "end_lineno": 1,
+         "end_col_offset": 19,
+         "id": "str",
+         "ctx": "Load"
+        }
+       ],
+       "ctx": "Load"
+      },
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 24,
+     "end_lineno": 1,
+     "end_col_offset": 25,
+     "id": "T",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 24,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 10,
+      "name": "Ts",
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 14,
+     "end_lineno": 1,
+     "end_col_offset": 24,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 19,
+      "id": "tuple",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Tuple",
+      "lineno": 1,
+      "col_offset": 20,
+      "end_lineno": 1,
+      "end_col_offset": 23,
+      "elts": [
+       {
+        "_type": "Starred",
+        "lineno": 1,
+        "col_offset": 20,
+        "end_lineno": 1,
+        "end_col_offset": 23,
+        "value": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 21,
+         "end_lineno": 1,
+         "end_col_offset": 23,
+         "id": "Ts",
+         "ctx": "Load"
+        },
+        "ctx": "Load"
+       }
+      ],
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 30,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "ParamSpec",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 10,
+      "name": "P",
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 14,
+     "end_lineno": 1,
+     "end_col_offset": 30,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 22,
+      "id": "Callable",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Tuple",
+      "lineno": 1,
+      "col_offset": 23,
+      "end_lineno": 1,
+      "end_col_offset": 29,
+      "elts": [
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 23,
+        "end_lineno": 1,
+        "end_col_offset": 24,
+        "id": "P",
+        "ctx": "Load"
+       },
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 26,
+        "end_lineno": 1,
+        "end_col_offset": 29,
+        "id": "int",
+        "ctx": "Load"
+       }
+      ],
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 38,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 8,
+      "name": "T",
+      "bound": null,
+      "default_value": null
+     },
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 1,
+      "col_offset": 10,
+      "end_lineno": 1,
+      "end_col_offset": 13,
+      "name": "Ts",
+      "default_value": null
+     },
+     {
+      "_type": "ParamSpec",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "name": "P",
+      "default_value": null
+     }
+    ],
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 22,
+     "end_lineno": 1,
+     "end_col_offset": 38,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 22,
+      "end_lineno": 1,
+      "end_col_offset": 27,
+      "id": "tuple",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Tuple",
+      "lineno": 1,
+      "col_offset": 28,
+      "end_lineno": 1,
+      "end_col_offset": 37,
+      "elts": [
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 28,
+        "end_lineno": 1,
+        "end_col_offset": 29,
+        "id": "T",
+        "ctx": "Load"
+       },
+       {
+        "_type": "Starred",
+        "lineno": 1,
+        "col_offset": 31,
+        "end_lineno": 1,
+        "end_col_offset": 34,
+        "value": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 32,
+         "end_lineno": 1,
+         "end_col_offset": 34,
+         "id": "Ts",
+         "ctx": "Load"
+        },
+        "ctx": "Load"
+       },
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 36,
+        "end_lineno": 1,
+        "end_col_offset": 37,
+        "id": "P",
+        "ctx": "Load"
+       }
+      ],
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 19,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "name": "T",
+      "bound": null,
+      "default_value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 11,
+       "end_lineno": 1,
+       "end_col_offset": 14,
+       "id": "int",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 18,
+     "end_lineno": 1,
+     "end_col_offset": 19,
+     "id": "T",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 25,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 20,
+      "name": "T",
+      "bound": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 10,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "id": "int",
+       "ctx": "Load"
+      },
+      "default_value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 16,
+       "end_lineno": 1,
+       "end_col_offset": 20,
+       "id": "bool",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 24,
+     "end_lineno": 1,
+     "end_col_offset": 25,
+     "id": "T",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 43,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 29,
+      "name": "Ts",
+      "default_value": {
+       "_type": "Starred",
+       "lineno": 1,
+       "col_offset": 13,
+       "end_lineno": 1,
+       "end_col_offset": 29,
+       "value": {
+        "_type": "Subscript",
+        "lineno": 1,
+        "col_offset": 14,
+        "end_lineno": 1,
+        "end_col_offset": 29,
+        "value": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 14,
+         "end_lineno": 1,
+         "end_col_offset": 19,
+         "id": "tuple",
+         "ctx": "Load"
+        },
+        "slice": {
+         "_type": "Tuple",
+         "lineno": 1,
+         "col_offset": 20,
+         "end_lineno": 1,
+         "end_col_offset": 28,
+         "elts": [
+          {
+           "_type": "Name",
+           "lineno": 1,
+           "col_offset": 20,
+           "end_lineno": 1,
+           "end_col_offset": 23,
+           "id": "int",
+           "ctx": "Load"
+          },
+          {
+           "_type": "Constant",
+           "lineno": 1,
+           "col_offset": 25,
+           "end_lineno": 1,
+           "end_col_offset": 28,
+           "value": {
+            "t": "Ellipsis"
+           },
+           "kind": null
+          }
+         ],
+         "ctx": "Load"
+        },
+        "ctx": "Load"
+       },
+       "ctx": "Load"
+      }
+     }
+    ],
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 33,
+     "end_lineno": 1,
+     "end_col_offset": 43,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 33,
+      "end_lineno": 1,
+      "end_col_offset": 38,
+      "id": "tuple",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Tuple",
+      "lineno": 1,
+      "col_offset": 39,
+      "end_lineno": 1,
+      "end_col_offset": 42,
+      "elts": [
+       {
+        "_type": "Starred",
+        "lineno": 1,
+        "col_offset": 39,
+        "end_lineno": 1,
+        "end_col_offset": 42,
+        "value": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 40,
+         "end_lineno": 1,
+         "end_col_offset": 42,
+         "id": "Ts",
+         "ctx": "Load"
+        },
+        "ctx": "Load"
+       }
+      ],
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 22,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 16,
+      "name": "Ts",
+      "default_value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 13,
+       "end_lineno": 1,
+       "end_col_offset": 16,
+       "id": "int",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 20,
+     "end_lineno": 1,
+     "end_col_offset": 22,
+     "id": "Ts",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 28,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "ParamSpec",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 23,
+      "name": "P",
+      "default_value": {
+       "_type": "List",
+       "lineno": 1,
+       "col_offset": 13,
+       "end_lineno": 1,
+       "end_col_offset": 23,
+       "elts": [
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 14,
+         "end_lineno": 1,
+         "end_col_offset": 17,
+         "id": "int",
+         "ctx": "Load"
+        },
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 19,
+         "end_lineno": 1,
+         "end_col_offset": 22,
+         "id": "str",
+         "ctx": "Load"
+        }
+       ],
+       "ctx": "Load"
+      }
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 27,
+     "end_lineno": 1,
+     "end_col_offset": 28,
+     "id": "P",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "TypeAlias",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 48,
+    "name": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "X",
+     "ctx": "Store"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "name": "T",
+      "bound": null,
+      "default_value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 11,
+       "end_lineno": 1,
+       "end_col_offset": 14,
+       "id": "int",
+       "ctx": "Load"
+      }
+     },
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 1,
+      "col_offset": 16,
+      "end_lineno": 1,
+      "end_col_offset": 33,
+      "name": "Ts",
+      "default_value": {
+       "_type": "Starred",
+       "lineno": 1,
+       "col_offset": 22,
+       "end_lineno": 1,
+       "end_col_offset": 33,
+       "value": {
+        "_type": "Subscript",
+        "lineno": 1,
+        "col_offset": 23,
+        "end_lineno": 1,
+        "end_col_offset": 33,
+        "value": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 23,
+         "end_lineno": 1,
+         "end_col_offset": 28,
+         "id": "tuple",
+         "ctx": "Load"
+        },
+        "slice": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 29,
+         "end_lineno": 1,
+         "end_col_offset": 32,
+         "id": "str",
+         "ctx": "Load"
+        },
+        "ctx": "Load"
+       },
+       "ctx": "Load"
+      }
+     },
+     {
+      "_type": "ParamSpec",
+      "lineno": 1,
+      "col_offset": 35,
+      "end_lineno": 1,
+      "end_col_offset": 43,
+      "name": "P",
+      "default_value": {
+       "_type": "List",
+       "lineno": 1,
+       "col_offset": 41,
+       "end_lineno": 1,
+       "end_col_offset": 43,
+       "elts": [],
+       "ctx": "Load"
+      }
+     }
+    ],
+    "value": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 47,
+     "end_lineno": 1,
+     "end_col_offset": 48,
+     "id": "T",
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "FunctionDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 12,
+    "name": "f",
+    "args": {
+     "_type": "arguments",
+     "posonlyargs": [],
+     "args": [
+      {
+       "_type": "arg",
+       "lineno": 1,
+       "col_offset": 9,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "arg": "x",
+       "annotation": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 12,
+        "end_lineno": 1,
+        "end_col_offset": 13,
+        "id": "T",
+        "ctx": "Load"
+       }
+      }
+     ],
+     "vararg": null,
+     "kwonlyargs": [],
+     "kw_defaults": [],
+     "kwarg": null,
+     "defaults": []
+    },
+    "body": [
+     {
+      "_type": "Return",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 12,
+      "value": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 11,
+       "end_lineno": 2,
+       "end_col_offset": 12,
+       "id": "x",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "decorator_list": [],
+    "returns": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 18,
+     "end_lineno": 1,
+     "end_col_offset": 19,
+     "id": "T",
+     "ctx": "Load"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 7,
+      "name": "T",
+      "bound": null,
+      "default_value": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "FunctionDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 57,
+    "name": "f",
+    "args": {
+     "_type": "arguments",
+     "posonlyargs": [],
+     "args": [
+      {
+       "_type": "arg",
+       "lineno": 1,
+       "col_offset": 29,
+       "end_lineno": 1,
+       "end_col_offset": 33,
+       "arg": "x",
+       "annotation": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 32,
+        "end_lineno": 1,
+        "end_col_offset": 33,
+        "id": "T",
+        "ctx": "Load"
+       }
+      }
+     ],
+     "vararg": {
+      "_type": "arg",
+      "lineno": 1,
+      "col_offset": 36,
+      "end_lineno": 1,
+      "end_col_offset": 45,
+      "arg": "args",
+      "annotation": {
+       "_type": "Starred",
+       "lineno": 1,
+       "col_offset": 42,
+       "end_lineno": 1,
+       "end_col_offset": 45,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 43,
+        "end_lineno": 1,
+        "end_col_offset": 45,
+        "id": "Ts",
+        "ctx": "Load"
+       },
+       "ctx": "Load"
+      }
+     },
+     "kwonlyargs": [],
+     "kw_defaults": [],
+     "kwarg": null,
+     "defaults": []
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 53,
+      "end_lineno": 1,
+      "end_col_offset": 57
+     }
+    ],
+    "decorator_list": [],
+    "returns": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 50,
+     "end_lineno": 1,
+     "end_col_offset": 51,
+     "id": "T",
+     "ctx": "Load"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 17,
+      "name": "T",
+      "bound": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 9,
+       "end_lineno": 1,
+       "end_col_offset": 17,
+       "id": "Hashable",
+       "ctx": "Load"
+      },
+      "default_value": null
+     },
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 1,
+      "col_offset": 19,
+      "end_lineno": 1,
+      "end_col_offset": 22,
+      "name": "Ts",
+      "default_value": null
+     },
+     {
+      "_type": "ParamSpec",
+      "lineno": 1,
+      "col_offset": 24,
+      "end_lineno": 1,
+      "end_col_offset": 27,
+      "name": "P",
+      "default_value": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "FunctionDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 27,
+    "name": "f",
+    "args": {
+     "_type": "arguments",
+     "posonlyargs": [],
+     "args": [],
+     "vararg": null,
+     "kwonlyargs": [],
+     "kw_defaults": [],
+     "kwarg": null,
+     "defaults": []
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 23,
+      "end_lineno": 1,
+      "end_col_offset": 27
+     }
+    ],
+    "decorator_list": [],
+    "returns": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 20,
+     "end_lineno": 1,
+     "end_col_offset": 21,
+     "id": "T",
+     "ctx": "Load"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 13,
+      "name": "T",
+      "bound": null,
+      "default_value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 10,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "id": "int",
+       "ctx": "Load"
+      }
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "AsyncFunctionDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 12,
+    "name": "f",
+    "args": {
+     "_type": "arguments",
+     "posonlyargs": [],
+     "args": [
+      {
+       "_type": "arg",
+       "lineno": 1,
+       "col_offset": 15,
+       "end_lineno": 1,
+       "end_col_offset": 19,
+       "arg": "x",
+       "annotation": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 18,
+        "end_lineno": 1,
+        "end_col_offset": 19,
+        "id": "T",
+        "ctx": "Load"
+       }
+      }
+     ],
+     "vararg": null,
+     "kwonlyargs": [],
+     "kw_defaults": [],
+     "kwarg": null,
+     "defaults": []
+    },
+    "body": [
+     {
+      "_type": "Return",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 12,
+      "value": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 11,
+       "end_lineno": 2,
+       "end_col_offset": 12,
+       "id": "x",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "decorator_list": [],
+    "returns": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 24,
+     "end_lineno": 1,
+     "end_col_offset": 25,
+     "id": "T",
+     "ctx": "Load"
+    },
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 12,
+      "end_lineno": 1,
+      "end_col_offset": 13,
+      "name": "T",
+      "bound": null,
+      "default_value": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 9,
+      "name": "T",
+      "bound": null,
+      "default_value": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "Subscript",
+      "lineno": 1,
+      "col_offset": 26,
+      "end_lineno": 1,
+      "end_col_offset": 33,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 26,
+       "end_lineno": 1,
+       "end_col_offset": 30,
+       "id": "Base",
+       "ctx": "Load"
+      },
+      "slice": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 31,
+       "end_lineno": 1,
+       "end_col_offset": 32,
+       "id": "T",
+       "ctx": "Load"
+      },
+      "ctx": "Load"
+     }
+    ],
+    "keywords": [
+     {
+      "_type": "keyword",
+      "lineno": 1,
+      "col_offset": 35,
+      "end_lineno": 1,
+      "end_col_offset": 46,
+      "arg": "metaclass",
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 45,
+       "end_lineno": 1,
+       "end_col_offset": 46,
+       "id": "M",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "name": "T",
+      "bound": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 11,
+       "end_lineno": 1,
+       "end_col_offset": 14,
+       "id": "int",
+       "ctx": "Load"
+      },
+      "default_value": null
+     },
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 1,
+      "col_offset": 16,
+      "end_lineno": 1,
+      "end_col_offset": 19,
+      "name": "Ts",
+      "default_value": null
+     },
+     {
+      "_type": "ParamSpec",
+      "lineno": 1,
+      "col_offset": 21,
+      "end_lineno": 1,
+      "end_col_offset": 24,
+      "name": "P",
+      "default_value": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "AnnAssign",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8,
+      "target": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 4,
+       "end_lineno": 2,
+       "end_col_offset": 5,
+       "id": "x",
+       "ctx": "Store"
+      },
+      "annotation": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 7,
+       "end_lineno": 2,
+       "end_col_offset": 8,
+       "id": "T",
+       "ctx": "Load"
+      },
+      "value": null,
+      "simple": 1
+     }
+    ],
+    "decorator_list": [],
+    "type_params": [
+     {
+      "_type": "TypeVar",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 15,
+      "name": "T",
+      "bound": null,
+      "default_value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 12,
+       "end_lineno": 1,
+       "end_col_offset": 15,
+       "id": "str",
+       "ctx": "Load"
+      }
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 2,
+    "col_offset": 0,
+    "end_lineno": 3,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 3,
+      "col_offset": 4,
+      "end_lineno": 3,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 1,
+      "end_lineno": 1,
+      "end_col_offset": 10,
+      "id": "decorator",
+      "ctx": "Load"
+     }
+    ],
+    "type_params": [
+     {
+      "_type": "TypeVarTuple",
+      "lineno": 2,
+      "col_offset": 8,
+      "end_lineno": 2,
+      "end_col_offset": 25,
+      "name": "Ts",
+      "default_value": {
+       "_type": "Starred",
+       "lineno": 2,
+       "col_offset": 14,
+       "end_lineno": 2,
+       "end_col_offset": 25,
+       "value": {
+        "_type": "Subscript",
+        "lineno": 2,
+        "col_offset": 15,
+        "end_lineno": 2,
+        "end_col_offset": 25,
+        "value": {
+         "_type": "Name",
+         "lineno": 2,
+         "col_offset": 15,
+         "end_lineno": 2,
+         "end_col_offset": 20,
+         "id": "tuple",
+         "ctx": "Load"
+        },
+        "slice": {
+         "_type": "Name",
+         "lineno": 2,
+         "col_offset": 21,
+         "end_lineno": 2,
+         "end_col_offset": 24,
+         "id": "int",
+         "ctx": "Load"
+        },
+        "ctx": "Load"
+       },
+       "ctx": "Load"
+      }
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Assign",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 8,
+    "targets": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 0,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "type",
+      "ctx": "Store"
+     }
+    ],
+    "value": {
+     "_type": "Constant",
+     "lineno": 1,
+     "col_offset": 7,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "value": {
+      "t": "int",
+      "v": "1"
+     },
+     "kind": null
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Expr",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 0,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 0,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "type",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 6,
+       "id": "x",
+       "ctx": "Load"
+      }
+     ],
+     "keywords": []
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Assign",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "targets": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 0,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "type",
+      "ctx": "Store"
+     }
+    ],
+    "value": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 7,
+     "end_lineno": 1,
+     "end_col_offset": 14,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 11,
+      "id": "type",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 12,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "id": "x",
+       "ctx": "Load"
+      }
+     ],
+     "keywords": []
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Expr",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "value": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 0,
+     "end_lineno": 1,
+     "end_col_offset": 9,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 0,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "type",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 5,
+      "end_lineno": 1,
+      "end_col_offset": 8,
+      "id": "int",
+      "ctx": "Load"
+     },
+     "ctx": "Load"
+    }
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Assign",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "targets": [
+     {
+      "_type": "Subscript",
+      "lineno": 1,
+      "col_offset": 0,
+      "end_lineno": 1,
+      "end_col_offset": 9,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 0,
+       "end_lineno": 1,
+       "end_col_offset": 4,
+       "id": "type",
+       "ctx": "Load"
+      },
+      "slice": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 5,
+       "end_lineno": 1,
+       "end_col_offset": 8,
+       "id": "int",
+       "ctx": "Load"
+      },
+      "ctx": "Store"
+     }
+    ],
+    "value": {
+     "_type": "Constant",
+     "lineno": 1,
+     "col_offset": 12,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "value": {
+      "t": "int",
+      "v": "1"
+     },
+     "kind": null
+    }
+   }
+  ],
+  "type_ignores": []
+ }
+]

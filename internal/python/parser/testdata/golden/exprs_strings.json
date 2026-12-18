@@ -1,0 +1,782 @@
+[
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "value": {
+   "t": "str",
+   "v": ""
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "str",
+   "v": "abc"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "str",
+   "v": "abc"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "value": {
+   "t": "str",
+   "v": "ab"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "value": {
+   "t": "str",
+   "v": "abc"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "value": {
+   "t": "str",
+   "v": "ab"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 1,
+  "end_lineno": 2,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "ab"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "a"
+  },
+  "kind": "u"
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "a"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "value": {
+   "t": "str",
+   "v": "ab"
+  },
+  "kind": "u"
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "value": {
+   "t": "str",
+   "v": "ab"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "value": {
+   "t": "bytes",
+   "v": ""
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "bytes",
+   "v": "78797a"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "value": {
+   "t": "bytes",
+   "v": "7879"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "bytes",
+   "v": "5c6e"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "value": {
+   "t": "bytes",
+   "v": "5c642b"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "bytes",
+   "v": "5c73"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "value": {
+   "t": "bytes",
+   "v": "615c6e"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "value": {
+   "t": "bytes",
+   "v": "410a09"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "value": {
+   "t": "bytes",
+   "v": "00"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "value": {
+   "t": "bytes",
+   "v": "ff"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "bytes",
+   "v": "00"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "value": {
+   "t": "bytes",
+   "v": "27225c"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "bytes",
+   "v": "5c71"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "str",
+   "v": "\\n"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "str",
+   "v": "a\\b"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "value": {
+   "t": "str",
+   "v": "\\d{2}"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "str",
+   "v": "a\nb"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "value": {
+   "t": "str",
+   "v": "\t\u000b\f\u0007\b\r"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "\\"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "'"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "\""
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "\u0000"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "\u0007"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "str",
+   "v": "?"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "str",
+   "v": "ǿ"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "str",
+   "v": "A"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "value": {
+   "t": "str",
+   "v": "ÿ"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "é"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "value": {
+   "t": "str",
+   "v": "A"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 12,
+  "value": {
+   "t": "str",
+   "v": "😀"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "value": {
+   "t": "str_hex",
+   "v": "eda080"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "value": {
+   "t": "str_hex",
+   "v": "edbfbf"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 12,
+  "value": {
+   "t": "str",
+   "v": "•"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 15,
+  "value": {
+   "t": "str",
+   "v": "\n"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 8,
+  "value": {
+   "t": "str",
+   "v": "\n"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 26,
+  "value": {
+   "t": "str",
+   "v": "a"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 25,
+  "value": {
+   "t": "str",
+   "v": "각"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 32,
+  "value": {
+   "t": "str",
+   "v": "一"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 21,
+  "value": {
+   "t": "str",
+   "v": "é•mix@"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "\\q"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "\\8"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "\\e"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 2,
+  "end_col_offset": 2,
+  "value": {
+   "t": "str",
+   "v": "ab"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 12,
+  "value": {
+   "t": "str",
+   "v": "triple"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 2,
+  "end_col_offset": 7,
+  "value": {
+   "t": "str",
+   "v": "m\nline"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 3,
+  "end_col_offset": 4,
+  "value": {
+   "t": "str",
+   "v": "a\nb\nc"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 21,
+  "value": {
+   "t": "str",
+   "v": "quotes \" inside"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "value": {
+   "t": "str",
+   "v": "it's"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 15,
+  "value": {
+   "t": "str",
+   "v": "héllo wörld"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 23,
+  "value": {
+   "t": "str",
+   "v": "日本語テキスト"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 17,
+  "value": {
+   "t": "str",
+   "v": "emoji 😀 here"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "value": {
+   "t": "str",
+   "v": "abcde"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 35,
+  "value": {
+   "t": "str",
+   "v": "long implicit concatenation"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 1,
+  "end_lineno": 3,
+  "end_col_offset": 9,
+  "value": {
+   "t": "str",
+   "v": "multilineconcat"
+  },
+  "kind": null
+ }
+]

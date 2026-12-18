@@ -1,0 +1,938 @@
+[
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 13
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 12,
+      "id": "Base",
+      "ctx": "Load"
+     }
+    ],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 13,
+      "id": "Base1",
+      "ctx": "Load"
+     },
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 20,
+      "id": "Base2",
+      "ctx": "Load"
+     }
+    ],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 12,
+      "id": "Base",
+      "ctx": "Load"
+     }
+    ],
+    "keywords": [
+     {
+      "_type": "keyword",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 28,
+      "arg": "metaclass",
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 24,
+       "end_lineno": 1,
+       "end_col_offset": 28,
+       "id": "Meta",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "Starred",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 9,
+       "end_lineno": 1,
+       "end_col_offset": 14,
+       "id": "bases",
+       "ctx": "Load"
+      },
+      "ctx": "Load"
+     }
+    ],
+    "keywords": [
+     {
+      "_type": "keyword",
+      "lineno": 1,
+      "col_offset": 16,
+      "end_lineno": 1,
+      "end_col_offset": 24,
+      "arg": null,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 18,
+       "end_lineno": 1,
+       "end_col_offset": 24,
+       "id": "kwargs",
+       "ctx": "Load"
+      }
+     }
+    ],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "GeneratorExp",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 22,
+      "elt": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 9,
+       "end_lineno": 1,
+       "end_col_offset": 10,
+       "id": "x",
+       "ctx": "Load"
+      },
+      "generators": [
+       {
+        "_type": "comprehension",
+        "target": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 15,
+         "end_lineno": 1,
+         "end_col_offset": 16,
+         "id": "x",
+         "ctx": "Store"
+        },
+        "iter": {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 20,
+         "end_lineno": 1,
+         "end_col_offset": 21,
+         "id": "y",
+         "ctx": "Load"
+        },
+        "ifs": [],
+        "is_async": 0
+       }
+      ]
+     }
+    ],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 2,
+    "col_offset": 0,
+    "end_lineno": 3,
+    "end_col_offset": 8,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 3,
+      "col_offset": 4,
+      "end_lineno": 3,
+      "end_col_offset": 8
+     }
+    ],
+    "decorator_list": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 1,
+      "end_lineno": 1,
+      "end_col_offset": 9,
+      "id": "register",
+      "ctx": "Load"
+     }
+    ],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 3,
+    "col_offset": 0,
+    "end_lineno": 9,
+    "end_col_offset": 21,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "Name",
+      "lineno": 3,
+      "col_offset": 8,
+      "end_lineno": 3,
+      "end_col_offset": 9,
+      "id": "D",
+      "ctx": "Load"
+     }
+    ],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "Expr",
+      "lineno": 4,
+      "col_offset": 4,
+      "end_lineno": 4,
+      "end_col_offset": 20,
+      "value": {
+       "_type": "Constant",
+       "lineno": 4,
+       "col_offset": 4,
+       "end_lineno": 4,
+       "end_col_offset": 20,
+       "value": {
+        "t": "str",
+        "v": "Docstring."
+       },
+       "kind": null
+      }
+     },
+     {
+      "_type": "Assign",
+      "lineno": 6,
+      "col_offset": 4,
+      "end_lineno": 6,
+      "end_col_offset": 9,
+      "targets": [
+       {
+        "_type": "Name",
+        "lineno": 6,
+        "col_offset": 4,
+        "end_lineno": 6,
+        "end_col_offset": 5,
+        "id": "x",
+        "ctx": "Store"
+       }
+      ],
+      "value": {
+       "_type": "Constant",
+       "lineno": 6,
+       "col_offset": 8,
+       "end_lineno": 6,
+       "end_col_offset": 9,
+       "value": {
+        "t": "int",
+        "v": "1"
+       },
+       "kind": null
+      }
+     },
+     {
+      "_type": "FunctionDef",
+      "lineno": 8,
+      "col_offset": 4,
+      "end_lineno": 9,
+      "end_col_offset": 21,
+      "name": "method",
+      "args": {
+       "_type": "arguments",
+       "posonlyargs": [],
+       "args": [
+        {
+         "_type": "arg",
+         "lineno": 8,
+         "col_offset": 15,
+         "end_lineno": 8,
+         "end_col_offset": 19,
+         "arg": "self",
+         "annotation": null
+        }
+       ],
+       "vararg": null,
+       "kwonlyargs": [],
+       "kw_defaults": [],
+       "kwarg": null,
+       "defaults": []
+      },
+      "body": [
+       {
+        "_type": "Return",
+        "lineno": 9,
+        "col_offset": 8,
+        "end_lineno": 9,
+        "end_col_offset": 21,
+        "value": {
+         "_type": "Attribute",
+         "lineno": 9,
+         "col_offset": 15,
+         "end_lineno": 9,
+         "end_col_offset": 21,
+         "value": {
+          "_type": "Name",
+          "lineno": 9,
+          "col_offset": 15,
+          "end_lineno": 9,
+          "end_col_offset": 19,
+          "id": "self",
+          "ctx": "Load"
+         },
+         "attr": "x",
+         "ctx": "Load"
+        }
+       }
+      ],
+      "decorator_list": [],
+      "returns": null,
+      "type_params": []
+     }
+    ],
+    "decorator_list": [
+     {
+      "_type": "Attribute",
+      "lineno": 1,
+      "col_offset": 1,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 1,
+       "end_lineno": 1,
+       "end_col_offset": 2,
+       "id": "a",
+       "ctx": "Load"
+      },
+      "attr": "b",
+      "ctx": "Load"
+     },
+     {
+      "_type": "Call",
+      "lineno": 2,
+      "col_offset": 1,
+      "end_lineno": 2,
+      "end_col_offset": 4,
+      "func": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 1,
+       "end_lineno": 2,
+       "end_col_offset": 2,
+       "id": "c",
+       "ctx": "Load"
+      },
+      "args": [],
+      "keywords": []
+     }
+    ],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 6,
+    "end_col_offset": 12,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "ClassDef",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 3,
+      "end_col_offset": 12,
+      "name": "Inner",
+      "bases": [],
+      "keywords": [],
+      "body": [
+       {
+        "_type": "Pass",
+        "lineno": 3,
+        "col_offset": 8,
+        "end_lineno": 3,
+        "end_col_offset": 12
+       }
+      ],
+      "decorator_list": [],
+      "type_params": []
+     },
+     {
+      "_type": "FunctionDef",
+      "lineno": 5,
+      "col_offset": 4,
+      "end_lineno": 6,
+      "end_col_offset": 12,
+      "name": "f",
+      "args": {
+       "_type": "arguments",
+       "posonlyargs": [],
+       "args": [
+        {
+         "_type": "arg",
+         "lineno": 5,
+         "col_offset": 10,
+         "end_lineno": 5,
+         "end_col_offset": 14,
+         "arg": "self",
+         "annotation": null
+        }
+       ],
+       "vararg": null,
+       "kwonlyargs": [],
+       "kw_defaults": [],
+       "kwarg": null,
+       "defaults": []
+      },
+      "body": [
+       {
+        "_type": "Pass",
+        "lineno": 6,
+        "col_offset": 8,
+        "end_lineno": 6,
+        "end_col_offset": 12
+       }
+      ],
+      "decorator_list": [],
+      "returns": null,
+      "type_params": []
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 6,
+    "end_col_offset": 24,
+    "name": "C",
+    "bases": [
+     {
+      "_type": "Subscript",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "value": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 8,
+       "end_lineno": 1,
+       "end_col_offset": 15,
+       "id": "Generic",
+       "ctx": "Load"
+      },
+      "slice": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 16,
+       "end_lineno": 1,
+       "end_col_offset": 17,
+       "id": "T",
+       "ctx": "Load"
+      },
+      "ctx": "Load"
+     }
+    ],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "AnnAssign",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 17,
+      "target": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 4,
+       "end_lineno": 2,
+       "end_col_offset": 8,
+       "id": "attr",
+       "ctx": "Store"
+      },
+      "annotation": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 10,
+       "end_lineno": 2,
+       "end_col_offset": 13,
+       "id": "int",
+       "ctx": "Load"
+      },
+      "value": {
+       "_type": "Constant",
+       "lineno": 2,
+       "col_offset": 16,
+       "end_lineno": 2,
+       "end_col_offset": 17,
+       "value": {
+        "t": "int",
+        "v": "0"
+       },
+       "kind": null
+      },
+      "simple": 1
+     },
+     {
+      "_type": "FunctionDef",
+      "lineno": 5,
+      "col_offset": 4,
+      "end_lineno": 6,
+      "end_col_offset": 24,
+      "name": "value",
+      "args": {
+       "_type": "arguments",
+       "posonlyargs": [],
+       "args": [
+        {
+         "_type": "arg",
+         "lineno": 5,
+         "col_offset": 14,
+         "end_lineno": 5,
+         "end_col_offset": 18,
+         "arg": "self",
+         "annotation": null
+        }
+       ],
+       "vararg": null,
+       "kwonlyargs": [],
+       "kw_defaults": [],
+       "kwarg": null,
+       "defaults": []
+      },
+      "body": [
+       {
+        "_type": "Return",
+        "lineno": 6,
+        "col_offset": 8,
+        "end_lineno": 6,
+        "end_col_offset": 24,
+        "value": {
+         "_type": "Attribute",
+         "lineno": 6,
+         "col_offset": 15,
+         "end_lineno": 6,
+         "end_col_offset": 24,
+         "value": {
+          "_type": "Name",
+          "lineno": 6,
+          "col_offset": 15,
+          "end_lineno": 6,
+          "end_col_offset": 19,
+          "id": "self",
+          "ctx": "Load"
+         },
+         "attr": "attr",
+         "ctx": "Load"
+        }
+       }
+      ],
+      "decorator_list": [
+       {
+        "_type": "Name",
+        "lineno": 4,
+        "col_offset": 5,
+        "end_lineno": 4,
+        "end_col_offset": 13,
+        "id": "property",
+        "ctx": "Load"
+       }
+      ],
+      "returns": {
+       "_type": "Name",
+       "lineno": 5,
+       "col_offset": 23,
+       "end_lineno": 5,
+       "end_col_offset": 26,
+       "id": "int",
+       "ctx": "Load"
+      },
+      "type_params": []
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ClassDef",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 5,
+    "end_col_offset": 29,
+    "name": "C",
+    "bases": [],
+    "keywords": [],
+    "body": [
+     {
+      "_type": "If",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 5,
+      "end_col_offset": 29,
+      "test": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 7,
+       "end_lineno": 2,
+       "end_col_offset": 16,
+       "id": "condition",
+       "ctx": "Load"
+      },
+      "body": [
+       {
+        "_type": "FunctionDef",
+        "lineno": 3,
+        "col_offset": 8,
+        "end_lineno": 3,
+        "end_col_offset": 25,
+        "name": "f",
+        "args": {
+         "_type": "arguments",
+         "posonlyargs": [],
+         "args": [
+          {
+           "_type": "arg",
+           "lineno": 3,
+           "col_offset": 14,
+           "end_lineno": 3,
+           "end_col_offset": 18,
+           "arg": "self",
+           "annotation": null
+          }
+         ],
+         "vararg": null,
+         "kwonlyargs": [],
+         "kw_defaults": [],
+         "kwarg": null,
+         "defaults": []
+        },
+        "body": [
+         {
+          "_type": "Pass",
+          "lineno": 3,
+          "col_offset": 21,
+          "end_lineno": 3,
+          "end_col_offset": 25
+         }
+        ],
+        "decorator_list": [],
+        "returns": null,
+        "type_params": []
+       }
+      ],
+      "orelse": [
+       {
+        "_type": "FunctionDef",
+        "lineno": 5,
+        "col_offset": 8,
+        "end_lineno": 5,
+        "end_col_offset": 29,
+        "name": "f",
+        "args": {
+         "_type": "arguments",
+         "posonlyargs": [],
+         "args": [
+          {
+           "_type": "arg",
+           "lineno": 5,
+           "col_offset": 14,
+           "end_lineno": 5,
+           "end_col_offset": 18,
+           "arg": "self",
+           "annotation": null
+          }
+         ],
+         "vararg": null,
+         "kwonlyargs": [],
+         "kw_defaults": [],
+         "kwarg": null,
+         "defaults": []
+        },
+        "body": [
+         {
+          "_type": "Return",
+          "lineno": 5,
+          "col_offset": 21,
+          "end_lineno": 5,
+          "end_col_offset": 29,
+          "value": {
+           "_type": "Constant",
+           "lineno": 5,
+           "col_offset": 28,
+           "end_lineno": 5,
+           "end_col_offset": 29,
+           "value": {
+            "t": "int",
+            "v": "1"
+           },
+           "kind": null
+          }
+         }
+        ],
+        "decorator_list": [],
+        "returns": null,
+        "type_params": []
+       }
+      ]
+     }
+    ],
+    "decorator_list": [],
+    "type_params": []
+   }
+  ],
+  "type_ignores": []
+ }
+]

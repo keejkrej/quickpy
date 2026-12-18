@@ -1,0 +1,584 @@
+[
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Import",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 9,
+      "name": "os",
+      "asname": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Import",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "name": "os.path",
+      "asname": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Import",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 9,
+      "name": "os",
+      "asname": null
+     },
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 11,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "name": "sys",
+      "asname": null
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Import",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 21,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 21,
+      "name": "os.path",
+      "asname": "osp"
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "Import",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 33,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 7,
+      "end_lineno": 1,
+      "end_col_offset": 19,
+      "name": "a.b.c",
+      "asname": "abc"
+     },
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 21,
+      "end_lineno": 1,
+      "end_col_offset": 22,
+      "name": "d",
+      "asname": null
+     },
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 24,
+      "end_lineno": 1,
+      "end_col_offset": 33,
+      "name": "e.f",
+      "asname": "ef"
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 19,
+    "module": "os",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 19,
+      "name": "path",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 24,
+    "module": "os",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 19,
+      "name": "path",
+      "asname": null
+     },
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 21,
+      "end_lineno": 1,
+      "end_col_offset": 24,
+      "name": "sep",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 36,
+    "module": "os.path",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 20,
+      "end_lineno": 1,
+      "end_col_offset": 29,
+      "name": "join",
+      "asname": "j"
+     },
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 31,
+      "end_lineno": 1,
+      "end_col_offset": 36,
+      "name": "split",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 21,
+    "module": null,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 21,
+      "name": "sibling",
+      "asname": null
+     }
+    ],
+    "level": 1
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 21,
+    "module": null,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 21,
+      "name": "parent",
+      "asname": null
+     }
+    ],
+    "level": 2
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 21,
+    "module": "mod",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 17,
+      "end_lineno": 1,
+      "end_col_offset": 21,
+      "name": "name",
+      "asname": null
+     }
+    ],
+    "level": 1
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 36,
+    "module": "pkg.mod",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 23,
+      "end_lineno": 1,
+      "end_col_offset": 36,
+      "name": "name",
+      "asname": "alias"
+     }
+    ],
+    "level": 3
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "module": null,
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 15,
+      "name": "a",
+      "asname": null
+     },
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 17,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "name": "b",
+      "asname": null
+     }
+    ],
+    "level": 1
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 15,
+    "module": "a",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 15,
+      "name": "*",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 16,
+    "module": "a",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 16,
+      "name": "*",
+      "asname": null
+     }
+    ],
+    "level": 1
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 17,
+    "module": "a",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 16,
+      "name": "b",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 20,
+    "module": "a",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 16,
+      "name": "b",
+      "asname": null
+     },
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 18,
+      "end_lineno": 1,
+      "end_col_offset": 19,
+      "name": "c",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 4,
+    "end_col_offset": 1,
+    "module": "a",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 5,
+      "name": "b",
+      "asname": null
+     },
+     {
+      "_type": "alias",
+      "lineno": 3,
+      "col_offset": 4,
+      "end_lineno": 3,
+      "end_col_offset": 10,
+      "name": "c",
+      "asname": "d"
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 20,
+    "module": "a.b",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 17,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "name": "x",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "ImportFrom",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 34,
+    "module": "__future__",
+    "names": [
+     {
+      "_type": "alias",
+      "lineno": 1,
+      "col_offset": 23,
+      "end_lineno": 1,
+      "end_col_offset": 34,
+      "name": "annotations",
+      "asname": null
+     }
+    ],
+    "level": 0
+   }
+  ],
+  "type_ignores": []
+ }
+]

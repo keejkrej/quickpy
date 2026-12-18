@@ -1,0 +1,1690 @@
+[
+ {
+  "_type": "Name",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 1,
+  "id": "x",
+  "ctx": "Load"
+ },
+ {
+  "_type": "Name",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "id": "foo_bar",
+  "ctx": "Load"
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "x",
+   "ctx": "Load"
+  },
+  "op": "Add",
+  "right": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 4,
+   "end_lineno": 1,
+   "end_col_offset": 5,
+   "id": "y",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "left": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 5,
+   "left": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 1,
+    "id": "a",
+    "ctx": "Load"
+   },
+   "op": "Add",
+   "right": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "id": "b",
+    "ctx": "Load"
+   }
+  },
+  "op": "Sub",
+  "right": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 8,
+   "end_lineno": 1,
+   "end_col_offset": 9,
+   "id": "c",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "left": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 5,
+   "left": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 1,
+    "id": "a",
+    "ctx": "Load"
+   },
+   "op": "Mult",
+   "right": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "id": "b",
+    "ctx": "Load"
+   }
+  },
+  "op": "Add",
+  "right": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 8,
+   "end_lineno": 1,
+   "end_col_offset": 13,
+   "left": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 8,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "id": "c",
+    "ctx": "Load"
+   },
+   "op": "Div",
+   "right": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 12,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "id": "d",
+    "ctx": "Load"
+   }
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "left": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 10,
+   "left": {
+    "_type": "BinOp",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "left": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 0,
+     "end_lineno": 1,
+     "end_col_offset": 1,
+     "id": "a",
+     "ctx": "Load"
+    },
+    "op": "FloorDiv",
+    "right": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "b",
+     "ctx": "Load"
+    }
+   },
+   "op": "Mod",
+   "right": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "id": "c",
+    "ctx": "Load"
+   }
+  },
+  "op": "MatMult",
+  "right": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 13,
+   "end_lineno": 1,
+   "end_col_offset": 14,
+   "id": "d",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "left": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 6,
+   "left": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 1,
+    "id": "a",
+    "ctx": "Load"
+   },
+   "op": "LShift",
+   "right": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "b",
+    "ctx": "Load"
+   }
+  },
+  "op": "RShift",
+  "right": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 10,
+   "end_lineno": 1,
+   "end_col_offset": 11,
+   "id": "c",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "op": "BitOr",
+  "right": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 4,
+   "end_lineno": 1,
+   "end_col_offset": 13,
+   "left": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "id": "b",
+    "ctx": "Load"
+   },
+   "op": "BitXor",
+   "right": {
+    "_type": "BinOp",
+    "lineno": 1,
+    "col_offset": 8,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "left": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 8,
+     "end_lineno": 1,
+     "end_col_offset": 9,
+     "id": "c",
+     "ctx": "Load"
+    },
+    "op": "BitAnd",
+    "right": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 12,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "id": "d",
+     "ctx": "Load"
+    }
+   }
+  }
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "op": "USub",
+  "operand": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 2,
+   "id": "x",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "op": "UAdd",
+  "operand": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 2,
+   "id": "x",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 2,
+  "op": "Invert",
+  "operand": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 2,
+   "id": "x",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "op": "USub",
+  "operand": {
+   "_type": "UnaryOp",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 3,
+   "op": "USub",
+   "operand": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 2,
+    "end_lineno": 1,
+    "end_col_offset": 3,
+    "id": "x",
+    "ctx": "Load"
+   }
+  }
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "op": "USub",
+  "operand": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 5,
+   "left": {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 1,
+    "end_lineno": 1,
+    "end_col_offset": 2,
+    "value": {
+     "t": "int",
+     "v": "2"
+    },
+    "kind": null
+   },
+   "op": "Pow",
+   "right": {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "int",
+     "v": "2"
+    },
+    "kind": null
+   }
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "left": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "value": {
+    "t": "int",
+    "v": "2"
+   },
+   "kind": null
+  },
+  "op": "Pow",
+  "right": {
+   "_type": "UnaryOp",
+   "lineno": 1,
+   "col_offset": 3,
+   "end_lineno": 1,
+   "end_col_offset": 5,
+   "op": "USub",
+   "operand": {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "value": {
+     "t": "int",
+     "v": "1"
+    },
+    "kind": null
+   }
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "left": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "value": {
+    "t": "int",
+    "v": "2"
+   },
+   "kind": null
+  },
+  "op": "Pow",
+  "right": {
+   "_type": "BinOp",
+   "lineno": 1,
+   "col_offset": 3,
+   "end_lineno": 1,
+   "end_col_offset": 7,
+   "left": {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 3,
+    "end_lineno": 1,
+    "end_col_offset": 4,
+    "value": {
+     "t": "int",
+     "v": "3"
+    },
+    "kind": null
+   },
+   "op": "Pow",
+   "right": {
+    "_type": "Constant",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "value": {
+     "t": "int",
+     "v": "4"
+    },
+    "kind": null
+   }
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 2,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "op": "Add",
+  "right": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 6,
+   "end_lineno": 1,
+   "end_col_offset": 7,
+   "id": "b",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "c",
+   "ctx": "Load"
+  },
+  "op": "Add",
+  "right": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 5,
+   "end_lineno": 1,
+   "end_col_offset": 6,
+   "id": "a",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "Name",
+  "lineno": 1,
+  "col_offset": 2,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "id": "x",
+  "ctx": "Load"
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "ops": [
+   "Eq"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "b",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "ops": [
+   "NotEq"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "b",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "ops": [
+   "Lt",
+   "LtE",
+   "Lt"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "id": "b",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "id": "c",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 13,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "id": "d",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "ops": [
+   "Gt",
+   "GtE"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "id": "b",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "id": "c",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "ops": [
+   "Is"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "b",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "ops": [
+   "IsNot"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "id": "b",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 6,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "x",
+   "ctx": "Load"
+  },
+  "ops": [
+   "In"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "y",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "x",
+   "ctx": "Load"
+  },
+  "ops": [
+   "NotIn"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "id": "y",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "op": "Not",
+  "operand": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 4,
+   "end_lineno": 1,
+   "end_col_offset": 5,
+   "id": "x",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 9,
+  "op": "Not",
+  "operand": {
+   "_type": "UnaryOp",
+   "lineno": 1,
+   "col_offset": 4,
+   "end_lineno": 1,
+   "end_col_offset": 9,
+   "op": "Not",
+   "operand": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 8,
+    "end_lineno": 1,
+    "end_col_offset": 9,
+    "id": "x",
+    "ctx": "Load"
+   }
+  }
+ },
+ {
+  "_type": "UnaryOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 10,
+  "op": "Not",
+  "operand": {
+   "_type": "Compare",
+   "lineno": 1,
+   "col_offset": 4,
+   "end_lineno": 1,
+   "end_col_offset": 10,
+   "left": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "id": "a",
+    "ctx": "Load"
+   },
+   "ops": [
+    "Eq"
+   ],
+   "comparators": [
+    {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 10,
+     "id": "b",
+     "ctx": "Load"
+    }
+   ]
+  }
+ },
+ {
+  "_type": "BoolOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "op": "And",
+  "values": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 1,
+    "id": "a",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "id": "b",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "BoolOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 11,
+  "op": "Or",
+  "values": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 1,
+    "id": "a",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "b",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 10,
+    "end_lineno": 1,
+    "end_col_offset": 11,
+    "id": "c",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "BoolOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 18,
+  "op": "Or",
+  "values": [
+   {
+    "_type": "BoolOp",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "op": "And",
+    "values": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 0,
+      "end_lineno": 1,
+      "end_col_offset": 1,
+      "id": "a",
+      "ctx": "Load"
+     },
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 7,
+      "id": "b",
+      "ctx": "Load"
+     }
+    ]
+   },
+   {
+    "_type": "BoolOp",
+    "lineno": 1,
+    "col_offset": 11,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "op": "And",
+    "values": [
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 11,
+      "end_lineno": 1,
+      "end_col_offset": 12,
+      "id": "c",
+      "ctx": "Load"
+     },
+     {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 17,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "id": "d",
+      "ctx": "Load"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "BoolOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 14,
+  "op": "Or",
+  "values": [
+   {
+    "_type": "UnaryOp",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "op": "Not",
+    "operand": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "a",
+     "ctx": "Load"
+    }
+   },
+   {
+    "_type": "UnaryOp",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "op": "Not",
+    "operand": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 13,
+     "end_lineno": 1,
+     "end_col_offset": 14,
+     "id": "b",
+     "ctx": "Load"
+    }
+   }
+  ]
+ },
+ {
+  "_type": "IfExp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 13,
+  "test": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 5,
+   "end_lineno": 1,
+   "end_col_offset": 6,
+   "id": "b",
+   "ctx": "Load"
+  },
+  "body": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "orelse": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 12,
+   "end_lineno": 1,
+   "end_col_offset": 13,
+   "id": "c",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "IfExp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 25,
+  "test": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 5,
+   "end_lineno": 1,
+   "end_col_offset": 6,
+   "id": "b",
+   "ctx": "Load"
+  },
+  "body": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "orelse": {
+   "_type": "IfExp",
+   "lineno": 1,
+   "col_offset": 12,
+   "end_lineno": 1,
+   "end_col_offset": 25,
+   "test": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 17,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "id": "d",
+    "ctx": "Load"
+   },
+   "body": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 12,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "id": "c",
+    "ctx": "Load"
+   },
+   "orelse": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 24,
+    "end_lineno": 1,
+    "end_col_offset": 25,
+    "id": "e",
+    "ctx": "Load"
+   }
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "left": {
+   "_type": "IfExp",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 14,
+   "test": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 7,
+    "id": "b",
+    "ctx": "Load"
+   },
+   "body": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 1,
+    "end_lineno": 1,
+    "end_col_offset": 2,
+    "id": "a",
+    "ctx": "Load"
+   },
+   "orelse": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 13,
+    "end_lineno": 1,
+    "end_col_offset": 14,
+    "id": "c",
+    "ctx": "Load"
+   }
+  },
+  "op": "Add",
+  "right": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 18,
+   "end_lineno": 1,
+   "end_col_offset": 19,
+   "value": {
+    "t": "int",
+    "v": "1"
+   },
+   "kind": null
+  }
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 24,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "x",
+   "ctx": "Load"
+  },
+  "ops": [
+   "Lt",
+   "Eq",
+   "Is",
+   "NotIn"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 4,
+    "end_lineno": 1,
+    "end_col_offset": 5,
+    "id": "y",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 9,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "id": "z",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 14,
+    "end_lineno": 1,
+    "end_col_offset": 15,
+    "id": "w",
+    "ctx": "Load"
+   },
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 23,
+    "end_lineno": 1,
+    "end_col_offset": 24,
+    "id": "v",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 19,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "op": "Add",
+  "right": {
+   "_type": "IfExp",
+   "lineno": 1,
+   "col_offset": 5,
+   "end_lineno": 1,
+   "end_col_offset": 18,
+   "test": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 10,
+    "end_lineno": 1,
+    "end_col_offset": 11,
+    "id": "c",
+    "ctx": "Load"
+   },
+   "body": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "b",
+    "ctx": "Load"
+   },
+   "orelse": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 17,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "id": "d",
+    "ctx": "Load"
+   }
+  }
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "bool",
+   "v": true
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 5,
+  "value": {
+   "t": "bool",
+   "v": false
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 4,
+  "value": {
+   "t": "None"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Constant",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 3,
+  "value": {
+   "t": "Ellipsis"
+  },
+  "kind": null
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "ops": [
+   "Lt"
+  ],
+  "comparators": [
+   {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 5,
+    "end_lineno": 1,
+    "end_col_offset": 6,
+    "id": "b",
+    "ctx": "Load"
+   }
+  ]
+ },
+ {
+  "_type": "NamedExpr",
+  "lineno": 1,
+  "col_offset": 1,
+  "end_lineno": 1,
+  "end_col_offset": 7,
+  "target": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 2,
+   "id": "x",
+   "ctx": "Store"
+  },
+  "value": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 6,
+   "end_lineno": 1,
+   "end_col_offset": 7,
+   "value": {
+    "t": "int",
+    "v": "1"
+   },
+   "kind": null
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 16,
+  "left": {
+   "_type": "NamedExpr",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 11,
+   "target": {
+    "_type": "Name",
+    "lineno": 1,
+    "col_offset": 1,
+    "end_lineno": 1,
+    "end_col_offset": 2,
+    "id": "x",
+    "ctx": "Store"
+   },
+   "value": {
+    "_type": "BinOp",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 11,
+    "left": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "op": "Add",
+    "right": {
+     "_type": "Constant",
+     "lineno": 1,
+     "col_offset": 10,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "value": {
+      "t": "int",
+      "v": "1"
+     },
+     "kind": null
+    }
+   }
+  },
+  "op": "Mult",
+  "right": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 15,
+   "end_lineno": 1,
+   "end_col_offset": 16,
+   "value": {
+    "t": "int",
+    "v": "2"
+   },
+   "kind": null
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 1,
+  "end_lineno": 2,
+  "end_col_offset": 4,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 1,
+   "end_lineno": 1,
+   "end_col_offset": 2,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "op": "Add",
+  "right": {
+   "_type": "Name",
+   "lineno": 2,
+   "col_offset": 3,
+   "end_lineno": 2,
+   "end_col_offset": 4,
+   "id": "b",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "BinOp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 2,
+  "end_col_offset": 3,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "a",
+   "ctx": "Load"
+  },
+  "op": "Add",
+  "right": {
+   "_type": "Name",
+   "lineno": 2,
+   "col_offset": 2,
+   "end_lineno": 2,
+   "end_col_offset": 3,
+   "id": "b",
+   "ctx": "Load"
+  }
+ },
+ {
+  "_type": "Compare",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 16,
+  "left": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 1,
+   "id": "x",
+   "ctx": "Load"
+  },
+  "ops": [
+   "Eq"
+  ],
+  "comparators": [
+   {
+    "_type": "NamedExpr",
+    "lineno": 1,
+    "col_offset": 6,
+    "end_lineno": 1,
+    "end_col_offset": 15,
+    "target": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "y",
+     "ctx": "Store"
+    },
+    "value": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 11,
+     "end_lineno": 1,
+     "end_col_offset": 15,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 11,
+      "end_lineno": 1,
+      "end_col_offset": 12,
+      "id": "f",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 13,
+       "end_lineno": 1,
+       "end_col_offset": 14,
+       "id": "z",
+       "ctx": "Load"
+      }
+     ],
+     "keywords": []
+    }
+   }
+  ]
+ },
+ {
+  "_type": "IfExp",
+  "lineno": 1,
+  "col_offset": 0,
+  "end_lineno": 1,
+  "end_col_offset": 20,
+  "test": {
+   "_type": "Name",
+   "lineno": 1,
+   "col_offset": 8,
+   "end_lineno": 1,
+   "end_col_offset": 9,
+   "id": "x",
+   "ctx": "Load"
+  },
+  "body": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 0,
+   "end_lineno": 1,
+   "end_col_offset": 4,
+   "value": {
+    "t": "bool",
+    "v": true
+   },
+   "kind": null
+  },
+  "orelse": {
+   "_type": "Constant",
+   "lineno": 1,
+   "col_offset": 15,
+   "end_lineno": 1,
+   "end_col_offset": 20,
+   "value": {
+    "t": "bool",
+    "v": false
+   },
+   "kind": null
+  }
+ }
+]

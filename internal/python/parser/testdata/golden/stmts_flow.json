@@ -1,0 +1,2004 @@
+[
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 10,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 10
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 4,
+    "end_col_offset": 9,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Assign",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 9,
+      "targets": [
+       {
+        "_type": "Name",
+        "lineno": 2,
+        "col_offset": 4,
+        "end_lineno": 2,
+        "end_col_offset": 5,
+        "id": "a",
+        "ctx": "Store"
+       }
+      ],
+      "value": {
+       "_type": "Constant",
+       "lineno": 2,
+       "col_offset": 8,
+       "end_lineno": 2,
+       "end_col_offset": 9,
+       "value": {
+        "t": "int",
+        "v": "1"
+       },
+       "kind": null
+      }
+     }
+    ],
+    "orelse": [
+     {
+      "_type": "Assign",
+      "lineno": 4,
+      "col_offset": 4,
+      "end_lineno": 4,
+      "end_col_offset": 9,
+      "targets": [
+       {
+        "_type": "Name",
+        "lineno": 4,
+        "col_offset": 4,
+        "end_lineno": 4,
+        "end_col_offset": 5,
+        "id": "b",
+        "ctx": "Store"
+       }
+      ],
+      "value": {
+       "_type": "Constant",
+       "lineno": 4,
+       "col_offset": 8,
+       "end_lineno": 4,
+       "end_col_offset": 9,
+       "value": {
+        "t": "int",
+        "v": "2"
+       },
+       "kind": null
+      }
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 4,
+    "end_col_offset": 8,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": [
+     {
+      "_type": "If",
+      "lineno": 3,
+      "col_offset": 0,
+      "end_lineno": 4,
+      "end_col_offset": 8,
+      "test": {
+       "_type": "Name",
+       "lineno": 3,
+       "col_offset": 5,
+       "end_lineno": 3,
+       "end_col_offset": 6,
+       "id": "y",
+       "ctx": "Load"
+      },
+      "body": [
+       {
+        "_type": "Pass",
+        "lineno": 4,
+        "col_offset": 4,
+        "end_lineno": 4,
+        "end_col_offset": 8
+       }
+      ],
+      "orelse": []
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 8,
+    "end_col_offset": 8,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "a",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": [
+     {
+      "_type": "If",
+      "lineno": 3,
+      "col_offset": 0,
+      "end_lineno": 8,
+      "end_col_offset": 8,
+      "test": {
+       "_type": "Name",
+       "lineno": 3,
+       "col_offset": 5,
+       "end_lineno": 3,
+       "end_col_offset": 6,
+       "id": "b",
+       "ctx": "Load"
+      },
+      "body": [
+       {
+        "_type": "Pass",
+        "lineno": 4,
+        "col_offset": 4,
+        "end_lineno": 4,
+        "end_col_offset": 8
+       }
+      ],
+      "orelse": [
+       {
+        "_type": "If",
+        "lineno": 5,
+        "col_offset": 0,
+        "end_lineno": 8,
+        "end_col_offset": 8,
+        "test": {
+         "_type": "Name",
+         "lineno": 5,
+         "col_offset": 5,
+         "end_lineno": 5,
+         "end_col_offset": 6,
+         "id": "c",
+         "ctx": "Load"
+        },
+        "body": [
+         {
+          "_type": "Pass",
+          "lineno": 6,
+          "col_offset": 4,
+          "end_lineno": 6,
+          "end_col_offset": 8
+         }
+        ],
+        "orelse": [
+         {
+          "_type": "Pass",
+          "lineno": 8,
+          "col_offset": 4,
+          "end_lineno": 8,
+          "end_col_offset": 8
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 11,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Assign",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 11,
+      "targets": [
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 6,
+        "end_lineno": 1,
+        "end_col_offset": 7,
+        "id": "a",
+        "ctx": "Store"
+       }
+      ],
+      "value": {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 10,
+       "end_lineno": 1,
+       "end_col_offset": 11,
+       "value": {
+        "t": "int",
+        "v": "1"
+       },
+       "kind": null
+      }
+     },
+     {
+      "_type": "Assign",
+      "lineno": 1,
+      "col_offset": 13,
+      "end_lineno": 1,
+      "end_col_offset": 18,
+      "targets": [
+       {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 13,
+        "end_lineno": 1,
+        "end_col_offset": 14,
+        "id": "b",
+        "ctx": "Store"
+       }
+      ],
+      "value": {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 17,
+       "end_lineno": 1,
+       "end_col_offset": 18,
+       "value": {
+        "t": "int",
+        "v": "2"
+       },
+       "kind": null
+      }
+     }
+    ],
+    "orelse": [
+     {
+      "_type": "Assign",
+      "lineno": 2,
+      "col_offset": 6,
+      "end_lineno": 2,
+      "end_col_offset": 11,
+      "targets": [
+       {
+        "_type": "Name",
+        "lineno": 2,
+        "col_offset": 6,
+        "end_lineno": 2,
+        "end_col_offset": 7,
+        "id": "c",
+        "ctx": "Store"
+       }
+      ],
+      "value": {
+       "_type": "Constant",
+       "lineno": 2,
+       "col_offset": 10,
+       "end_lineno": 2,
+       "end_col_offset": 11,
+       "value": {
+        "t": "int",
+        "v": "3"
+       },
+       "kind": null
+      }
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 12,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 12
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 17,
+    "test": {
+     "_type": "NamedExpr",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "target": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 3,
+      "end_lineno": 1,
+      "end_col_offset": 4,
+      "id": "x",
+      "ctx": "Store"
+     },
+     "value": {
+      "_type": "Call",
+      "lineno": 1,
+      "col_offset": 8,
+      "end_lineno": 1,
+      "end_col_offset": 11,
+      "func": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 8,
+       "end_lineno": 1,
+       "end_col_offset": 9,
+       "id": "f",
+       "ctx": "Load"
+      },
+      "args": [],
+      "keywords": []
+     }
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 13,
+      "end_lineno": 1,
+      "end_col_offset": 17
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 25,
+    "test": {
+     "_type": "BoolOp",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 19,
+     "op": "Or",
+     "values": [
+      {
+       "_type": "BoolOp",
+       "lineno": 1,
+       "col_offset": 3,
+       "end_lineno": 1,
+       "end_col_offset": 10,
+       "op": "And",
+       "values": [
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 3,
+         "end_lineno": 1,
+         "end_col_offset": 4,
+         "id": "a",
+         "ctx": "Load"
+        },
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 9,
+         "end_lineno": 1,
+         "end_col_offset": 10,
+         "id": "b",
+         "ctx": "Load"
+        }
+       ]
+      },
+      {
+       "_type": "UnaryOp",
+       "lineno": 1,
+       "col_offset": 14,
+       "end_lineno": 1,
+       "end_col_offset": 19,
+       "op": "Not",
+       "operand": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 18,
+        "end_lineno": 1,
+        "end_col_offset": 19,
+        "id": "c",
+        "ctx": "Load"
+       }
+      }
+     ]
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 21,
+      "end_lineno": 1,
+      "end_col_offset": 25
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "While",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 10,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "AugAssign",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 10,
+      "target": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 4,
+       "end_lineno": 2,
+       "end_col_offset": 5,
+       "id": "x",
+       "ctx": "Store"
+      },
+      "op": "Sub",
+      "value": {
+       "_type": "Constant",
+       "lineno": 2,
+       "col_offset": 9,
+       "end_lineno": 2,
+       "end_col_offset": 10,
+       "value": {
+        "t": "int",
+        "v": "1"
+       },
+       "kind": null
+      }
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "While",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 13,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 13
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "While",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 4,
+    "end_col_offset": 10,
+    "test": {
+     "_type": "NamedExpr",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 21,
+     "target": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 11,
+      "id": "chunk",
+      "ctx": "Store"
+     },
+     "value": {
+      "_type": "Call",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 21,
+      "func": {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 15,
+       "end_lineno": 1,
+       "end_col_offset": 19,
+       "id": "read",
+       "ctx": "Load"
+      },
+      "args": [],
+      "keywords": []
+     }
+    },
+    "body": [
+     {
+      "_type": "Expr",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 17,
+      "value": {
+       "_type": "Call",
+       "lineno": 2,
+       "col_offset": 4,
+       "end_lineno": 2,
+       "end_col_offset": 17,
+       "func": {
+        "_type": "Name",
+        "lineno": 2,
+        "col_offset": 4,
+        "end_lineno": 2,
+        "end_col_offset": 10,
+        "id": "handle",
+        "ctx": "Load"
+       },
+       "args": [
+        {
+         "_type": "Name",
+         "lineno": 2,
+         "col_offset": 11,
+         "end_lineno": 2,
+         "end_col_offset": 16,
+         "id": "chunk",
+         "ctx": "Load"
+        }
+       ],
+       "keywords": []
+      }
+     }
+    ],
+    "orelse": [
+     {
+      "_type": "Expr",
+      "lineno": 4,
+      "col_offset": 4,
+      "end_lineno": 4,
+      "end_col_offset": 10,
+      "value": {
+       "_type": "Call",
+       "lineno": 4,
+       "col_offset": 4,
+       "end_lineno": 4,
+       "end_col_offset": 10,
+       "func": {
+        "_type": "Name",
+        "lineno": 4,
+        "col_offset": 4,
+        "end_lineno": 4,
+        "end_col_offset": 8,
+        "id": "done",
+        "ctx": "Load"
+       },
+       "args": [],
+       "keywords": []
+      }
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 12,
+    "target": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "i",
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 18,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "id": "range",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 15,
+       "end_lineno": 1,
+       "end_col_offset": 17,
+       "value": {
+        "t": "int",
+        "v": "10"
+       },
+       "kind": null
+      }
+     ],
+     "keywords": []
+    },
+    "body": [
+     {
+      "_type": "Expr",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 12,
+      "value": {
+       "_type": "Call",
+       "lineno": 2,
+       "col_offset": 4,
+       "end_lineno": 2,
+       "end_col_offset": 12,
+       "func": {
+        "_type": "Name",
+        "lineno": 2,
+        "col_offset": 4,
+        "end_lineno": 2,
+        "end_col_offset": 9,
+        "id": "print",
+        "ctx": "Load"
+       },
+       "args": [
+        {
+         "_type": "Name",
+         "lineno": 2,
+         "col_offset": 10,
+         "end_lineno": 2,
+         "end_col_offset": 11,
+         "id": "i",
+         "ctx": "Load"
+        }
+       ],
+       "keywords": []
+      }
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 28,
+    "target": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "i",
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 18,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "id": "range",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 15,
+       "end_lineno": 1,
+       "end_col_offset": 17,
+       "value": {
+        "t": "int",
+        "v": "10"
+       },
+       "kind": null
+      }
+     ],
+     "keywords": []
+    },
+    "body": [
+     {
+      "_type": "Expr",
+      "lineno": 1,
+      "col_offset": 20,
+      "end_lineno": 1,
+      "end_col_offset": 28,
+      "value": {
+       "_type": "Call",
+       "lineno": 1,
+       "col_offset": 20,
+       "end_lineno": 1,
+       "end_col_offset": 28,
+       "func": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 20,
+        "end_lineno": 1,
+        "end_col_offset": 25,
+        "id": "print",
+        "ctx": "Load"
+       },
+       "args": [
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 26,
+         "end_lineno": 1,
+         "end_col_offset": 27,
+         "id": "i",
+         "ctx": "Load"
+        }
+       ],
+       "keywords": []
+      }
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "target": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Tuple",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "elts": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 9,
+       "end_lineno": 1,
+       "end_col_offset": 10,
+       "id": "a",
+       "ctx": "Load"
+      },
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 12,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "id": "b",
+       "ctx": "Load"
+      }
+     ],
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "target": {
+     "_type": "Tuple",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "elts": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 4,
+       "end_lineno": 1,
+       "end_col_offset": 5,
+       "id": "i",
+       "ctx": "Store"
+      },
+      {
+       "_type": "Tuple",
+       "lineno": 1,
+       "col_offset": 7,
+       "end_lineno": 1,
+       "end_col_offset": 13,
+       "elts": [
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 8,
+         "end_lineno": 1,
+         "end_col_offset": 9,
+         "id": "a",
+         "ctx": "Store"
+        },
+        {
+         "_type": "Name",
+         "lineno": 1,
+         "col_offset": 11,
+         "end_lineno": 1,
+         "end_col_offset": 12,
+         "id": "b",
+         "ctx": "Store"
+        }
+       ],
+       "ctx": "Store"
+      }
+     ],
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 17,
+     "end_lineno": 1,
+     "end_col_offset": 33,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 17,
+      "end_lineno": 1,
+      "end_col_offset": 26,
+      "id": "enumerate",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 27,
+       "end_lineno": 1,
+       "end_col_offset": 32,
+       "id": "pairs",
+       "ctx": "Load"
+      }
+     ],
+     "keywords": []
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 4,
+    "end_col_offset": 8,
+    "target": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "x",
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 14,
+     "id": "items",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": [
+     {
+      "_type": "Pass",
+      "lineno": 4,
+      "col_offset": 4,
+      "end_lineno": 4,
+      "end_col_offset": 8
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "target": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 5,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "id": "x",
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 11,
+     "end_lineno": 1,
+     "end_col_offset": 12,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 18
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 17,
+    "target": {
+     "_type": "Tuple",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 6,
+     "elts": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 4,
+       "end_lineno": 1,
+       "end_col_offset": 5,
+       "id": "x",
+       "ctx": "Store"
+      }
+     ],
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 10,
+     "end_lineno": 1,
+     "end_col_offset": 11,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 13,
+      "end_lineno": 1,
+      "end_col_offset": 17
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 29,
+    "target": {
+     "_type": "Tuple",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 15,
+     "elts": [
+      {
+       "_type": "Starred",
+       "lineno": 1,
+       "col_offset": 4,
+       "end_lineno": 1,
+       "end_col_offset": 9,
+       "value": {
+        "_type": "Name",
+        "lineno": 1,
+        "col_offset": 5,
+        "end_lineno": 1,
+        "end_col_offset": 9,
+        "id": "init",
+        "ctx": "Store"
+       },
+       "ctx": "Store"
+      },
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 11,
+       "end_lineno": 1,
+       "end_col_offset": 15,
+       "id": "last",
+       "ctx": "Store"
+      }
+     ],
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 19,
+     "end_lineno": 1,
+     "end_col_offset": 23,
+     "id": "seqs",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 25,
+      "end_lineno": 1,
+      "end_col_offset": 29
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 18,
+    "target": {
+     "_type": "Attribute",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 7,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 4,
+      "end_lineno": 1,
+      "end_col_offset": 5,
+      "id": "a",
+      "ctx": "Load"
+     },
+     "attr": "b",
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 11,
+     "end_lineno": 1,
+     "end_col_offset": 12,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 14,
+      "end_lineno": 1,
+      "end_col_offset": 18
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 1,
+    "end_col_offset": 19,
+    "target": {
+     "_type": "Subscript",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 8,
+     "value": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 4,
+      "end_lineno": 1,
+      "end_col_offset": 5,
+      "id": "c",
+      "ctx": "Load"
+     },
+     "slice": {
+      "_type": "Constant",
+      "lineno": 1,
+      "col_offset": 6,
+      "end_lineno": 1,
+      "end_col_offset": 7,
+      "value": {
+       "t": "int",
+       "v": "0"
+      },
+      "kind": null
+     },
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 12,
+     "end_lineno": 1,
+     "end_col_offset": 13,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 19
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 8,
+    "end_col_offset": 12,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "a",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "If",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 8,
+      "end_col_offset": 12,
+      "test": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 7,
+       "end_lineno": 2,
+       "end_col_offset": 8,
+       "id": "b",
+       "ctx": "Load"
+      },
+      "body": [
+       {
+        "_type": "If",
+        "lineno": 3,
+        "col_offset": 8,
+        "end_lineno": 6,
+        "end_col_offset": 16,
+        "test": {
+         "_type": "Name",
+         "lineno": 3,
+         "col_offset": 11,
+         "end_lineno": 3,
+         "end_col_offset": 12,
+         "id": "c",
+         "ctx": "Load"
+        },
+        "body": [
+         {
+          "_type": "Pass",
+          "lineno": 4,
+          "col_offset": 12,
+          "end_lineno": 4,
+          "end_col_offset": 16
+         }
+        ],
+        "orelse": [
+         {
+          "_type": "Pass",
+          "lineno": 6,
+          "col_offset": 12,
+          "end_lineno": 6,
+          "end_col_offset": 16
+         }
+        ]
+       }
+      ],
+      "orelse": [
+       {
+        "_type": "If",
+        "lineno": 7,
+        "col_offset": 4,
+        "end_lineno": 8,
+        "end_col_offset": 12,
+        "test": {
+         "_type": "Name",
+         "lineno": 7,
+         "col_offset": 9,
+         "end_lineno": 7,
+         "end_col_offset": 10,
+         "id": "d",
+         "ctx": "Load"
+        },
+        "body": [
+         {
+          "_type": "Pass",
+          "lineno": 8,
+          "col_offset": 8,
+          "end_lineno": 8,
+          "end_col_offset": 12
+         }
+        ],
+        "orelse": []
+       }
+      ]
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "While",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 7,
+    "end_col_offset": 12,
+    "test": {
+     "_type": "Constant",
+     "lineno": 1,
+     "col_offset": 6,
+     "end_lineno": 1,
+     "end_col_offset": 10,
+     "value": {
+      "t": "bool",
+      "v": true
+     },
+     "kind": null
+    },
+    "body": [
+     {
+      "_type": "If",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 7,
+      "end_col_offset": 12,
+      "test": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 7,
+       "end_lineno": 2,
+       "end_col_offset": 8,
+       "id": "x",
+       "ctx": "Load"
+      },
+      "body": [
+       {
+        "_type": "Break",
+        "lineno": 3,
+        "col_offset": 8,
+        "end_lineno": 3,
+        "end_col_offset": 13
+       }
+      ],
+      "orelse": [
+       {
+        "_type": "If",
+        "lineno": 4,
+        "col_offset": 4,
+        "end_lineno": 7,
+        "end_col_offset": 12,
+        "test": {
+         "_type": "Name",
+         "lineno": 4,
+         "col_offset": 9,
+         "end_lineno": 4,
+         "end_col_offset": 10,
+         "id": "y",
+         "ctx": "Load"
+        },
+        "body": [
+         {
+          "_type": "Continue",
+          "lineno": 5,
+          "col_offset": 8,
+          "end_lineno": 5,
+          "end_col_offset": 16
+         }
+        ],
+        "orelse": [
+         {
+          "_type": "Pass",
+          "lineno": 7,
+          "col_offset": 8,
+          "end_lineno": 7,
+          "end_col_offset": 12
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "For",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 7,
+    "end_col_offset": 8,
+    "target": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 1,
+     "end_col_offset": 5,
+     "id": "i",
+     "ctx": "Store"
+    },
+    "iter": {
+     "_type": "Call",
+     "lineno": 1,
+     "col_offset": 9,
+     "end_lineno": 1,
+     "end_col_offset": 17,
+     "func": {
+      "_type": "Name",
+      "lineno": 1,
+      "col_offset": 9,
+      "end_lineno": 1,
+      "end_col_offset": 14,
+      "id": "range",
+      "ctx": "Load"
+     },
+     "args": [
+      {
+       "_type": "Constant",
+       "lineno": 1,
+       "col_offset": 15,
+       "end_lineno": 1,
+       "end_col_offset": 16,
+       "value": {
+        "t": "int",
+        "v": "3"
+       },
+       "kind": null
+      }
+     ],
+     "keywords": []
+    },
+    "body": [
+     {
+      "_type": "For",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 5,
+      "end_col_offset": 19,
+      "target": {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 8,
+       "end_lineno": 2,
+       "end_col_offset": 9,
+       "id": "j",
+       "ctx": "Store"
+      },
+      "iter": {
+       "_type": "Call",
+       "lineno": 2,
+       "col_offset": 13,
+       "end_lineno": 2,
+       "end_col_offset": 21,
+       "func": {
+        "_type": "Name",
+        "lineno": 2,
+        "col_offset": 13,
+        "end_lineno": 2,
+        "end_col_offset": 18,
+        "id": "range",
+        "ctx": "Load"
+       },
+       "args": [
+        {
+         "_type": "Constant",
+         "lineno": 2,
+         "col_offset": 19,
+         "end_lineno": 2,
+         "end_col_offset": 20,
+         "value": {
+          "t": "int",
+          "v": "3"
+         },
+         "kind": null
+        }
+       ],
+       "keywords": []
+      },
+      "body": [
+       {
+        "_type": "If",
+        "lineno": 3,
+        "col_offset": 8,
+        "end_lineno": 4,
+        "end_col_offset": 20,
+        "test": {
+         "_type": "Compare",
+         "lineno": 3,
+         "col_offset": 11,
+         "end_lineno": 3,
+         "end_col_offset": 17,
+         "left": {
+          "_type": "Name",
+          "lineno": 3,
+          "col_offset": 11,
+          "end_lineno": 3,
+          "end_col_offset": 12,
+          "id": "i",
+          "ctx": "Load"
+         },
+         "ops": [
+          "Eq"
+         ],
+         "comparators": [
+          {
+           "_type": "Name",
+           "lineno": 3,
+           "col_offset": 16,
+           "end_lineno": 3,
+           "end_col_offset": 17,
+           "id": "j",
+           "ctx": "Load"
+          }
+         ]
+        },
+        "body": [
+         {
+          "_type": "Continue",
+          "lineno": 4,
+          "col_offset": 12,
+          "end_lineno": 4,
+          "end_col_offset": 20
+         }
+        ],
+        "orelse": []
+       },
+       {
+        "_type": "Expr",
+        "lineno": 5,
+        "col_offset": 8,
+        "end_lineno": 5,
+        "end_col_offset": 19,
+        "value": {
+         "_type": "Call",
+         "lineno": 5,
+         "col_offset": 8,
+         "end_lineno": 5,
+         "end_col_offset": 19,
+         "func": {
+          "_type": "Name",
+          "lineno": 5,
+          "col_offset": 8,
+          "end_lineno": 5,
+          "end_col_offset": 13,
+          "id": "print",
+          "ctx": "Load"
+         },
+         "args": [
+          {
+           "_type": "Name",
+           "lineno": 5,
+           "col_offset": 14,
+           "end_lineno": 5,
+           "end_col_offset": 15,
+           "id": "i",
+           "ctx": "Load"
+          },
+          {
+           "_type": "Name",
+           "lineno": 5,
+           "col_offset": 17,
+           "end_lineno": 5,
+           "end_col_offset": 18,
+           "id": "j",
+           "ctx": "Load"
+          }
+         ],
+         "keywords": []
+        }
+       }
+      ],
+      "orelse": []
+     }
+    ],
+    "orelse": [
+     {
+      "_type": "Pass",
+      "lineno": 7,
+      "col_offset": 4,
+      "end_lineno": 7,
+      "end_col_offset": 8
+     }
+    ]
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 2,
+    "end_col_offset": 8,
+    "test": {
+     "_type": "Name",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 1,
+     "end_col_offset": 4,
+     "id": "x",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 2,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": []
+   },
+   {
+    "_type": "If",
+    "lineno": 6,
+    "col_offset": 0,
+    "end_lineno": 7,
+    "end_col_offset": 8,
+    "test": {
+     "_type": "Name",
+     "lineno": 6,
+     "col_offset": 3,
+     "end_lineno": 6,
+     "end_col_offset": 4,
+     "id": "y",
+     "ctx": "Load"
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 7,
+      "col_offset": 4,
+      "end_lineno": 7,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 3,
+    "end_col_offset": 8,
+    "test": {
+     "_type": "BoolOp",
+     "lineno": 1,
+     "col_offset": 3,
+     "end_lineno": 2,
+     "end_col_offset": 29,
+     "op": "And",
+     "values": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 3,
+       "end_lineno": 1,
+       "end_col_offset": 24,
+       "id": "very_long_condition_a",
+       "ctx": "Load"
+      },
+      {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 8,
+       "end_lineno": 2,
+       "end_col_offset": 29,
+       "id": "very_long_condition_b",
+       "ctx": "Load"
+      }
+     ]
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 3,
+      "col_offset": 4,
+      "end_lineno": 3,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ },
+ {
+  "_type": "Module",
+  "body": [
+   {
+    "_type": "If",
+    "lineno": 1,
+    "col_offset": 0,
+    "end_lineno": 3,
+    "end_col_offset": 8,
+    "test": {
+     "_type": "BoolOp",
+     "lineno": 1,
+     "col_offset": 4,
+     "end_lineno": 2,
+     "end_col_offset": 9,
+     "op": "Or",
+     "values": [
+      {
+       "_type": "Name",
+       "lineno": 1,
+       "col_offset": 4,
+       "end_lineno": 1,
+       "end_col_offset": 5,
+       "id": "a",
+       "ctx": "Load"
+      },
+      {
+       "_type": "Name",
+       "lineno": 2,
+       "col_offset": 8,
+       "end_lineno": 2,
+       "end_col_offset": 9,
+       "id": "b",
+       "ctx": "Load"
+      }
+     ]
+    },
+    "body": [
+     {
+      "_type": "Pass",
+      "lineno": 3,
+      "col_offset": 4,
+      "end_lineno": 3,
+      "end_col_offset": 8
+     }
+    ],
+    "orelse": []
+   }
+  ],
+  "type_ignores": []
+ }
+]
