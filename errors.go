@@ -77,6 +77,9 @@ type ToolCause struct {
 // wraps the context error and does not change execution state.
 var ErrWaitTimeout = errors.New("quickpy: wait timeout")
 
+// ErrPending tells the VM to suspend and retry DurableTool.Wait on Resume.
+var ErrPending = errors.New("quickpy: durable operation pending")
+
 func invalidRequest(op, msg string) *Error {
 	return &Error{Kind: KindInvalidRequest, Op: op, Message: msg}
 }

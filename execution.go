@@ -5,6 +5,7 @@ import (
 	"errors"
 	"fmt"
 	"strconv"
+	"strings"
 	"sync"
 	"unicode/utf8"
 )
@@ -35,16 +36,14 @@ type Execution struct {
 	finished bool
 }
 
-func newExecution(r *Runtime, id string, ctx context.Context, cancel context.CancelCauseFunc, sink func(Event), maxOutputBytes, maxStateBytes int) *Execution {
+func newExecution(r *Runtime, ctx context.Context, cancel context.CancelCauseFunc, sink func(Event)) *Execution {
 	return &Execution{
-		id:             id,
-		runtime:        r,
-		ctx:            ctx,
-		cancel:         cancel,
-		done:           make(chan struct{}),
-		sink:           sink,
-		maxOutputBytes: maxOutputBytes,
-		maxStateBytes:  maxStateBytes,
+		runtime:       r,
+		ctx:           ctx,
+		cancel:        cancel,
+		done:          make(chan struct{}),
+		sink:          sink,
+		maxStateBytes: r.opts.MaxStateBytes,
 	}
 }
 
@@ -93,6 +92,10 @@ func (e *Execution) terminal() (Result, error) {
 	defer e.mu.Unlock()
 	res := e.result
 	res.Outputs = cloneEvents(e.result.Outputs)
+	res.State = cloneValue(e.result.State)
+	res.Value = cloneValue(e.result.Value)
+	res.Continuation = append([]byte(nil), e.result.Continuation...)
+	res.Guest.Imports = append([]Import(nil), e.result.Guest.Imports...)
 	return res, e.err
 }
 
@@ -209,7 +212,9 @@ func (e *Execution) finish(res engineResult, err error) {
 		res.Status = latched.Status
 	}
 
-	if err == nil && res.StateWritten {
+	// Native state is already validated against its encoded size inside
+	// vmEngine.Execute, while the execution deadline is still active.
+	if err == nil && res.StateWritten && !e.runtime.isVM() {
 		size, serr := stateSize(res.State)
 		if serr != nil {
 			err = &Error{Kind: KindProtocolError, Status: StatusFailed, ExecutionID: e.id, Op: "execute", Message: "invalid state value: " + serr.Error()}
@@ -230,6 +235,8 @@ func (e *Execution) finish(res engineResult, err error) {
 		}
 		res.State = nil
 		res.StateWritten = false
+		res.Value = nil
+		res.Continuation = nil
 		status = statusForError(err)
 	}
 	if status == "" {
@@ -243,6 +250,9 @@ func (e *Execution) finish(res engineResult, err error) {
 		State:        res.State,
 		StateWritten: res.StateWritten,
 		ToolCalls:    res.ToolCalls,
+		Instructions: res.Instructions,
+		Value:        res.Value,
+		Continuation: res.Continuation,
 		Duration:     res.Duration,
 		Guest:        res.Guest,
 	}
@@ -297,5 +307,6 @@ func clipUTF8(s string, max int) string {
 	for max > 0 && !utf8.RuneStart(s[max]) {
 		max--
 	}
-	return s[:max]
+	// A short event or diagnostic can outlive a much larger guest string.
+	return strings.Clone(s[:max])
 }
