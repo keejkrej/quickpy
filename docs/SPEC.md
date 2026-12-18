@@ -1,5 +1,10 @@
 # QuickPy Technical Specification
 
+> **Scope: MicroPython/WASM compatibility engine.** This specification covers
+> runtimes created with an explicit `Artifact`. For the default Go VM and
+> resumable execution, see the [README](../README.md) and
+> [ADR-0002](adr/0002-resumable-bytecode.md).
+
 **Status:** M1 implementation, not stable / v0.1
 **Scope:** This document defines the intended contract and architecture. M0 feasibility is complete and independently verified (see `cmd/quickpy-spike/README.md` and `guest/M0_NOTES.md` for build hashes, commands, and measurements). M1 is accepted as a milestone (independent verification, 2026-11-18). Nothing here should be read as a claim of production GA, a stable 1.0 API, CPython compatibility, or pi-go integration. Support is explicitly experimental.
 

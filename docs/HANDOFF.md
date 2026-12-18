@@ -1,5 +1,9 @@
 # QuickPy handoff
 
+> **Scope: MicroPython/WASM compatibility engine.** This handoff records the
+> M0–M2 guest build, verification, and plans for the explicit `Artifact` path.
+> Start with the [README](../README.md) for the default Go VM.
+
 This document is for a new agent picking up QuickPy on a new machine. It
 describes what exists, how to verify it, what is still open, and how the
 repository is being handed over.
